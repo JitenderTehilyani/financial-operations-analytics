@@ -1,0 +1,1001 @@
+customer_id,signup_date,segment,industry,country,plan,mrr,contract_length,support_tickets,usage_score,nps_score,churn_date,customer_segment_id
+CUST_00000,07/31/24,Startup,Technology,USA,Basic,49,24,11,85,-5,,1
+CUST_00001,11/12/24,Startup,Real Estate,Canada,Basic,49,36,7,76,-8,,1
+CUST_00002,07/10/24,Startup,Finance,Australia,Professional,149,36,9,62,16,04/24/25,1
+CUST_00003,07/27/24,Mid-Market,Manufacturing,Canada,Basic,49,12,0,48,-18,,1
+CUST_00004,10/07/24,Enterprise,Retail,Other,Basic,49,36,8,87,35,,0
+CUST_00005,01/28/23,Small Business,Real Estate,Canada,Professional,149,36,7,65,42,,0
+CUST_00006,09/11/24,Enterprise,Healthcare,Australia,Basic,49,12,5,37,46,,3
+CUST_00007,07/09/24,Startup,Finance,Australia,Business,399,36,2,84,0,09/14/25,2
+CUST_00008,12/06/23,Enterprise,Finance,Australia,Professional,149,24,2,48,54,,3
+CUST_00009,11/27/23,Enterprise,Real Estate,Other,Basic,49,12,7,34,28,,3
+CUST_00010,10/01/24,Small Business,Real Estate,Australia,Professional,149,36,4,30,10,,1
+CUST_00011,05/20/24,Mid-Market,Technology,USA,Professional,149,1,9,19,81,,3
+CUST_00012,12/14/23,Mid-Market,Manufacturing,Australia,Professional,149,12,10,52,65,,3
+CUST_00013,04/17/24,Enterprise,Technology,Canada,Basic,49,12,6,24,91,,3
+CUST_00014,08/19/23,Enterprise,Technology,Canada,Basic,49,1,4,92,74,,0
+CUST_00015,07/09/23,Mid-Market,Manufacturing,Canada,Professional,149,36,7,57,43,,0
+CUST_00016,08/13/23,Mid-Market,Healthcare,Other,Basic,49,36,9,95,68,,0
+CUST_00017,01/20/24,Small Business,Technology,Canada,Basic,49,12,9,30,95,,3
+CUST_00018,01/12/24,Startup,Technology,Other,Basic,49,12,3,69,44,,0
+CUST_00019,10/10/23,Enterprise,Finance,Other,Professional,149,36,1,59,-17,,1
+CUST_00020,09/24/24,Mid-Market,Manufacturing,Australia,Basic,49,36,2,32,7,02/27/25,1
+CUST_00021,09/19/24,Enterprise,Retail,USA,Business,399,24,7,22,14,,2
+CUST_00022,09/16/23,Enterprise,Healthcare,Australia,Professional,149,12,10,78,44,,0
+CUST_00023,12/25/23,Mid-Market,Healthcare,Australia,Business,399,12,6,13,-2,,2
+CUST_00024,03/31/24,Small Business,Manufacturing,Other,Business,399,1,1,87,-13,,2
+CUST_00025,02/15/24,Enterprise,Real Estate,Other,Business,399,24,5,81,-11,,2
+CUST_00026,10/10/24,Small Business,Real Estate,Canada,Business,399,36,8,18,-17,,2
+CUST_00027,11/14/23,Mid-Market,Finance,Canada,Basic,49,24,3,44,23,,3
+CUST_00028,11/07/24,Startup,Finance,Australia,Professional,149,36,8,30,0,,1
+CUST_00029,08/13/23,Startup,Manufacturing,UK,Basic,49,36,1,67,27,,0
+CUST_00030,08/22/23,Enterprise,Finance,UK,Basic,49,24,1,27,73,,3
+CUST_00031,11/14/24,Mid-Market,Healthcare,Canada,Professional,149,12,8,81,97,,0
+CUST_00032,10/25/24,Small Business,Healthcare,UK,Professional,149,36,11,90,-6,06/03/25,1
+CUST_00033,01/09/24,Enterprise,Retail,Canada,Basic,49,24,6,52,-12,,1
+CUST_00034,11/02/24,Mid-Market,Real Estate,Other,Professional,149,1,6,15,-28,,1
+CUST_00035,08/30/24,Mid-Market,Manufacturing,Australia,Business,399,24,0,95,55,,2
+CUST_00036,04/16/24,Small Business,Technology,USA,Professional,149,1,10,87,-22,,1
+CUST_00037,08/21/23,Enterprise,Real Estate,Australia,Professional,149,36,5,76,63,,0
+CUST_00038,11/22/24,Mid-Market,Technology,Canada,Business,399,24,6,21,-11,12/31/25,2
+CUST_00039,04/23/23,Mid-Market,Retail,Canada,Business,399,24,10,21,4,,2
+CUST_00040,05/11/24,Mid-Market,Retail,Australia,Professional,149,1,5,75,22,,0
+CUST_00041,03/17/24,Small Business,Finance,Canada,Business,399,24,5,11,79,04/26/25,2
+CUST_00042,07/17/24,Enterprise,Retail,UK,Business,399,24,1,24,-27,,2
+CUST_00043,09/25/23,Enterprise,Retail,UK,Business,399,36,5,32,71,,2
+CUST_00044,05/24/24,Enterprise,Technology,Canada,Basic,49,24,3,38,16,,1
+CUST_00045,01/21/24,Enterprise,Finance,Canada,Basic,49,12,8,90,63,,0
+CUST_00046,01/22/24,Startup,Retail,UK,Basic,49,1,11,16,17,,3
+CUST_00047,04/23/23,Startup,Real Estate,Canada,Basic,49,24,0,37,60,,3
+CUST_00048,09/04/24,Enterprise,Retail,Canada,Professional,149,1,7,23,53,,3
+CUST_00049,09/16/24,Small Business,Finance,Australia,Professional,149,1,4,53,37,,3
+CUST_00050,03/22/23,Startup,Manufacturing,USA,Business,399,1,0,39,94,,2
+CUST_00051,11/29/24,Mid-Market,Finance,UK,Basic,49,24,3,90,42,12/09/25,0
+CUST_00052,04/23/23,Startup,Technology,Australia,Business,399,24,0,41,-27,09/23/25,2
+CUST_00053,01/02/23,Mid-Market,Manufacturing,USA,Professional,149,1,5,79,45,11/11/25,0
+CUST_00054,10/03/24,Enterprise,Real Estate,Canada,Professional,149,12,1,97,42,,0
+CUST_00055,08/08/23,Startup,Healthcare,Canada,Business,399,1,4,15,46,,2
+CUST_00056,07/19/24,Small Business,Finance,Australia,Professional,149,12,6,36,17,,3
+CUST_00057,08/13/23,Startup,Technology,Canada,Basic,49,1,1,91,71,,0
+CUST_00058,01/20/24,Startup,Real Estate,Other,Business,399,36,5,97,75,,2
+CUST_00059,02/07/24,Startup,Manufacturing,Australia,Basic,49,1,5,33,46,07/22/25,3
+CUST_00060,09/29/24,Enterprise,Real Estate,USA,Basic,49,1,4,43,8,,1
+CUST_00061,05/10/23,Small Business,Finance,Australia,Business,399,24,4,49,27,,2
+CUST_00062,02/22/23,Startup,Retail,UK,Basic,49,12,2,56,-12,,1
+CUST_00063,11/14/24,Small Business,Finance,Australia,Professional,149,36,9,88,57,,0
+CUST_00064,11/02/24,Enterprise,Healthcare,Canada,Basic,49,12,9,84,82,,0
+CUST_00065,02/20/24,Mid-Market,Finance,Canada,Business,399,36,10,95,46,,2
+CUST_00066,09/04/23,Startup,Manufacturing,Other,Basic,49,1,11,33,46,,3
+CUST_00067,03/14/24,Small Business,Manufacturing,Other,Business,399,24,1,74,-3,,2
+CUST_00068,07/22/23,Small Business,Finance,Other,Professional,149,24,6,27,35,,3
+CUST_00069,07/03/23,Enterprise,Manufacturing,USA,Basic,49,12,0,53,-21,,1
+CUST_00070,05/03/23,Startup,Retail,Other,Professional,149,24,5,85,95,,0
+CUST_00071,02/05/24,Mid-Market,Real Estate,USA,Business,399,12,5,66,27,,2
+CUST_00072,10/21/23,Small Business,Finance,Other,Basic,49,12,2,37,94,,3
+CUST_00073,10/07/23,Startup,Retail,USA,Basic,49,36,1,80,81,,0
+CUST_00074,09/01/24,Mid-Market,Real Estate,Australia,Basic,49,12,11,32,53,,3
+CUST_00075,07/17/23,Small Business,Real Estate,Australia,Professional,149,36,1,94,65,,0
+CUST_00076,05/25/24,Small Business,Retail,Canada,Professional,149,24,8,43,2,02/10/25,1
+CUST_00077,05/24/23,Mid-Market,Technology,USA,Professional,149,12,10,20,16,,3
+CUST_00078,08/31/24,Mid-Market,Finance,UK,Basic,49,12,4,95,81,,0
+CUST_00079,07/20/23,Enterprise,Real Estate,Canada,Basic,49,1,6,44,12,,1
+CUST_00080,05/04/23,Startup,Real Estate,Australia,Professional,149,12,11,51,-23,,1
+CUST_00081,07/06/23,Startup,Manufacturing,USA,Basic,49,12,4,37,-28,,1
+CUST_00082,11/22/23,Enterprise,Real Estate,Other,Basic,49,1,6,91,94,,0
+CUST_00083,04/08/24,Small Business,Retail,UK,Business,399,1,3,87,-19,,2
+CUST_00084,12/15/23,Mid-Market,Real Estate,Australia,Professional,149,24,7,91,53,,0
+CUST_00085,10/21/24,Mid-Market,Technology,Canada,Professional,149,12,10,33,-15,,1
+CUST_00086,02/07/24,Mid-Market,Finance,USA,Business,399,24,9,17,47,,2
+CUST_00087,12/12/23,Small Business,Finance,UK,Professional,149,24,10,62,28,,1
+CUST_00088,05/25/24,Mid-Market,Real Estate,USA,Business,399,1,9,81,32,,2
+CUST_00089,05/27/23,Mid-Market,Healthcare,Other,Basic,49,36,6,13,18,,3
+CUST_00090,05/28/23,Enterprise,Healthcare,Canada,Basic,49,24,9,14,20,,3
+CUST_00091,05/03/24,Small Business,Retail,USA,Basic,49,36,4,58,2,,1
+CUST_00092,10/01/24,Startup,Healthcare,Australia,Basic,49,12,10,39,-1,04/15/25,1
+CUST_00093,07/04/24,Enterprise,Retail,Canada,Professional,149,1,5,81,45,,0
+CUST_00094,12/04/23,Enterprise,Manufacturing,Australia,Basic,49,12,4,72,-16,07/12/25,1
+CUST_00095,10/02/24,Startup,Retail,USA,Basic,49,12,6,56,51,,0
+CUST_00096,04/17/24,Enterprise,Healthcare,Canada,Basic,49,1,11,35,61,,3
+CUST_00097,05/31/23,Small Business,Real Estate,Australia,Basic,49,12,1,66,-8,,1
+CUST_00098,02/19/24,Mid-Market,Manufacturing,Other,Professional,149,1,4,46,63,,3
+CUST_00099,10/25/23,Small Business,Healthcare,Other,Basic,49,36,9,16,14,,3
+CUST_00100,09/02/24,Startup,Retail,USA,Professional,149,12,2,49,31,,3
+CUST_00101,09/20/23,Startup,Technology,Canada,Basic,49,1,8,48,-16,,1
+CUST_00102,05/24/23,Enterprise,Finance,UK,Professional,149,24,5,71,15,,1
+CUST_00103,12/12/23,Small Business,Healthcare,Canada,Business,399,12,9,87,33,,2
+CUST_00104,09/15/24,Small Business,Retail,Other,Basic,49,36,2,62,44,,0
+CUST_00105,07/25/24,Startup,Manufacturing,Australia,Professional,149,1,6,13,21,,3
+CUST_00106,01/02/23,Small Business,Healthcare,UK,Basic,49,12,3,91,57,,0
+CUST_00107,10/31/23,Startup,Healthcare,USA,Basic,49,12,2,34,26,,3
+CUST_00108,09/11/23,Small Business,Finance,UK,Business,399,12,7,16,52,,2
+CUST_00109,10/13/24,Small Business,Retail,USA,Basic,49,36,3,37,35,,3
+CUST_00110,03/28/24,Small Business,Technology,UK,Basic,49,1,10,78,-11,,1
+CUST_00111,02/06/23,Startup,Manufacturing,USA,Professional,149,24,0,76,2,10/05/25,1
+CUST_00112,06/09/23,Enterprise,Retail,USA,Basic,49,24,5,29,41,,3
+CUST_00113,01/09/23,Small Business,Manufacturing,UK,Business,399,24,9,92,-6,,2
+CUST_00114,08/21/23,Startup,Healthcare,UK,Basic,49,1,10,20,15,12/20/25,3
+CUST_00115,04/09/23,Startup,Finance,USA,Business,399,24,10,76,42,,2
+CUST_00116,10/20/24,Small Business,Finance,Other,Professional,149,36,0,96,67,,0
+CUST_00117,07/27/23,Small Business,Real Estate,UK,Professional,149,1,4,16,26,08/25/25,3
+CUST_00118,05/11/23,Enterprise,Technology,Canada,Business,399,12,6,32,56,,2
+CUST_00119,02/08/24,Startup,Finance,Australia,Basic,49,36,5,70,24,,0
+CUST_00120,06/01/23,Startup,Healthcare,USA,Business,399,12,1,80,30,,2
+CUST_00121,02/23/23,Mid-Market,Technology,USA,Basic,49,24,10,43,58,,3
+CUST_00122,04/30/23,Startup,Retail,Australia,Basic,49,36,3,28,-23,,1
+CUST_00123,11/03/24,Enterprise,Finance,Other,Basic,49,1,10,67,-15,08/09/25,1
+CUST_00124,09/19/24,Mid-Market,Technology,Australia,Professional,149,36,1,18,85,,3
+CUST_00125,08/09/24,Mid-Market,Healthcare,UK,Basic,49,12,10,57,30,,1
+CUST_00126,09/16/24,Mid-Market,Real Estate,Australia,Business,399,1,0,91,-16,03/09/25,2
+CUST_00127,02/24/24,Small Business,Manufacturing,USA,Business,399,36,2,50,71,,2
+CUST_00128,02/26/24,Small Business,Manufacturing,Australia,Business,399,36,2,57,23,,2
+CUST_00129,04/14/23,Startup,Healthcare,Canada,Basic,49,36,11,54,-17,,1
+CUST_00130,09/11/23,Mid-Market,Healthcare,UK,Professional,149,36,6,34,5,,1
+CUST_00131,08/15/23,Enterprise,Manufacturing,Australia,Basic,49,1,0,87,74,,0
+CUST_00132,04/22/23,Small Business,Real Estate,USA,Basic,49,12,8,34,51,07/16/25,3
+CUST_00133,05/24/24,Enterprise,Technology,UK,Basic,49,36,10,28,36,,3
+CUST_00134,04/17/24,Enterprise,Manufacturing,USA,Basic,49,1,5,48,-21,,1
+CUST_00135,04/09/23,Small Business,Healthcare,Other,Professional,149,12,3,88,18,,0
+CUST_00136,06/02/23,Small Business,Finance,Canada,Professional,149,36,2,89,80,09/13/25,0
+CUST_00137,12/04/23,Small Business,Retail,Other,Basic,49,12,2,36,34,05/19/25,3
+CUST_00138,06/12/23,Small Business,Real Estate,Canada,Basic,49,12,1,83,26,,0
+CUST_00139,11/11/24,Mid-Market,Real Estate,Australia,Basic,49,1,1,72,-4,,1
+CUST_00140,06/10/23,Mid-Market,Finance,UK,Basic,49,12,11,77,82,,0
+CUST_00141,08/02/24,Mid-Market,Finance,Australia,Business,399,1,9,28,40,,2
+CUST_00142,02/02/24,Mid-Market,Healthcare,Canada,Basic,49,36,4,37,52,,3
+CUST_00143,10/04/23,Startup,Manufacturing,Canada,Basic,49,12,8,94,26,,0
+CUST_00144,05/18/24,Mid-Market,Technology,Canada,Basic,49,12,1,87,89,11/08/25,0
+CUST_00145,01/27/24,Small Business,Real Estate,USA,Business,399,24,1,42,62,,2
+CUST_00146,05/15/23,Enterprise,Real Estate,UK,Business,399,36,11,19,-16,,2
+CUST_00147,07/14/23,Mid-Market,Finance,Australia,Professional,149,36,5,92,80,,0
+CUST_00148,02/05/24,Startup,Manufacturing,Australia,Professional,149,24,9,39,70,,3
+CUST_00149,10/01/24,Small Business,Real Estate,Other,Professional,149,24,1,31,88,,3
+CUST_00150,02/02/23,Enterprise,Technology,Canada,Basic,49,1,11,12,45,,3
+CUST_00151,11/18/24,Enterprise,Finance,Canada,Business,399,1,3,91,-11,,2
+CUST_00152,04/04/24,Mid-Market,Technology,Canada,Professional,149,12,5,84,42,,0
+CUST_00153,04/14/24,Enterprise,Manufacturing,Australia,Professional,149,12,4,57,91,05/29/25,0
+CUST_00154,01/10/24,Mid-Market,Real Estate,Other,Professional,149,12,0,11,10,,3
+CUST_00155,01/22/23,Mid-Market,Retail,USA,Professional,149,12,5,85,99,,0
+CUST_00156,10/31/24,Small Business,Real Estate,UK,Professional,149,1,0,63,-8,04/09/25,1
+CUST_00157,02/07/23,Small Business,Manufacturing,USA,Business,399,36,2,15,-8,,2
+CUST_00158,08/18/23,Startup,Real Estate,Australia,Business,399,12,9,49,-22,,2
+CUST_00159,12/31/23,Small Business,Real Estate,Canada,Professional,149,36,4,11,-18,03/17/25,1
+CUST_00160,07/16/24,Small Business,Healthcare,UK,Professional,149,12,9,82,20,,0
+CUST_00161,03/13/24,Mid-Market,Real Estate,Australia,Basic,49,24,4,11,33,,3
+CUST_00162,10/10/23,Small Business,Real Estate,Australia,Professional,149,12,9,83,21,,0
+CUST_00163,01/27/23,Mid-Market,Technology,Australia,Basic,49,12,5,64,7,,1
+CUST_00164,08/14/23,Mid-Market,Retail,UK,Professional,149,12,11,81,69,,0
+CUST_00165,10/04/23,Small Business,Technology,UK,Business,399,1,9,69,20,,2
+CUST_00166,08/31/24,Startup,Technology,Other,Professional,149,24,7,15,24,,3
+CUST_00167,10/11/23,Startup,Finance,Other,Basic,49,12,4,28,78,,3
+CUST_00168,04/25/24,Enterprise,Healthcare,USA,Basic,49,12,10,36,13,,1
+CUST_00169,03/28/24,Enterprise,Technology,UK,Basic,49,36,0,10,79,,3
+CUST_00170,10/20/24,Small Business,Manufacturing,UK,Professional,149,24,4,42,97,,3
+CUST_00171,05/30/24,Startup,Manufacturing,UK,Basic,49,12,2,49,74,10/09/25,3
+CUST_00172,06/30/24,Mid-Market,Real Estate,Other,Basic,49,36,3,41,-21,,1
+CUST_00173,07/11/23,Enterprise,Finance,Australia,Basic,49,36,7,78,69,04/19/25,0
+CUST_00174,02/18/23,Mid-Market,Healthcare,Canada,Professional,149,1,6,26,78,,3
+CUST_00175,05/26/24,Enterprise,Healthcare,Other,Professional,149,36,10,17,77,,3
+CUST_00176,01/17/23,Small Business,Real Estate,UK,Basic,49,12,4,66,63,,0
+CUST_00177,06/21/23,Startup,Manufacturing,Other,Basic,49,1,1,51,32,07/07/25,3
+CUST_00178,08/08/23,Enterprise,Retail,USA,Professional,149,1,5,18,53,,3
+CUST_00179,06/07/23,Startup,Finance,UK,Professional,149,12,10,96,-6,,1
+CUST_00180,04/21/24,Mid-Market,Real Estate,USA,Professional,149,24,5,44,-19,,1
+CUST_00181,02/15/23,Small Business,Finance,UK,Basic,49,36,9,80,-6,,1
+CUST_00182,01/08/24,Startup,Manufacturing,Other,Professional,149,1,9,88,-20,,1
+CUST_00183,06/01/24,Small Business,Manufacturing,Australia,Basic,49,24,10,62,33,07/18/25,0
+CUST_00184,04/09/23,Startup,Retail,Canada,Business,399,12,5,63,95,10/30/25,2
+CUST_00185,02/06/23,Mid-Market,Retail,USA,Professional,149,36,8,93,19,,0
+CUST_00186,10/07/23,Mid-Market,Healthcare,Other,Basic,49,36,10,34,58,,3
+CUST_00187,12/15/23,Small Business,Finance,Australia,Basic,49,1,7,76,68,,0
+CUST_00188,05/11/24,Mid-Market,Finance,Other,Professional,149,36,7,71,85,,0
+CUST_00189,10/29/23,Enterprise,Manufacturing,USA,Business,399,36,0,64,65,,2
+CUST_00190,06/30/23,Startup,Healthcare,Canada,Professional,149,36,4,55,-17,,1
+CUST_00191,08/29/24,Mid-Market,Real Estate,Other,Professional,149,36,6,33,-30,,1
+CUST_00192,04/09/23,Enterprise,Finance,UK,Professional,149,12,5,55,-6,11/23/25,1
+CUST_00193,11/30/24,Small Business,Healthcare,Australia,Professional,149,24,4,31,41,,3
+CUST_00194,04/26/23,Enterprise,Healthcare,Other,Basic,49,12,7,20,38,,3
+CUST_00195,07/10/23,Small Business,Manufacturing,Australia,Business,399,12,2,57,74,,2
+CUST_00196,09/10/23,Small Business,Healthcare,UK,Basic,49,1,5,17,-8,,1
+CUST_00197,06/10/23,Startup,Retail,Canada,Basic,49,36,4,48,-22,,1
+CUST_00198,09/13/23,Startup,Retail,Canada,Business,399,12,7,44,87,,2
+CUST_00199,11/19/23,Enterprise,Technology,UK,Basic,49,36,3,58,63,,0
+CUST_00200,05/08/23,Startup,Manufacturing,Australia,Basic,49,12,7,55,2,06/03/25,1
+CUST_00201,01/18/23,Startup,Real Estate,Other,Basic,49,12,9,47,99,,3
+CUST_00202,07/19/24,Startup,Technology,UK,Business,399,1,1,17,-17,,2
+CUST_00203,07/23/24,Enterprise,Retail,USA,Basic,49,24,8,63,-30,,1
+CUST_00204,11/19/23,Mid-Market,Technology,Australia,Basic,49,24,8,46,59,,3
+CUST_00205,11/16/24,Startup,Manufacturing,Canada,Basic,49,12,9,49,58,,3
+CUST_00206,09/17/24,Startup,Manufacturing,UK,Basic,49,1,9,43,59,02/09/25,3
+CUST_00207,10/15/23,Enterprise,Healthcare,Canada,Basic,49,36,5,88,-17,,1
+CUST_00208,10/24/24,Mid-Market,Finance,Australia,Basic,49,36,3,26,80,,3
+CUST_00209,09/30/24,Startup,Healthcare,Canada,Professional,149,12,3,42,52,,3
+CUST_00210,06/04/23,Small Business,Manufacturing,UK,Basic,49,24,5,56,41,,0
+CUST_00211,05/04/24,Enterprise,Retail,Australia,Basic,49,1,4,61,99,,0
+CUST_00212,01/21/24,Startup,Real Estate,USA,Basic,49,24,5,89,-4,,1
+CUST_00213,04/14/23,Startup,Retail,UK,Basic,49,36,6,18,43,05/13/25,3
+CUST_00214,01/28/24,Small Business,Healthcare,Other,Professional,149,24,6,42,68,,3
+CUST_00215,09/03/23,Small Business,Real Estate,UK,Professional,149,36,8,69,41,,0
+CUST_00216,06/25/23,Enterprise,Manufacturing,Australia,Basic,49,1,7,86,-8,,1
+CUST_00217,02/08/23,Enterprise,Retail,UK,Basic,49,1,5,30,37,05/12/25,3
+CUST_00218,04/21/24,Small Business,Manufacturing,USA,Basic,49,12,11,67,86,,0
+CUST_00219,11/12/24,Enterprise,Real Estate,USA,Business,399,12,5,94,75,,2
+CUST_00220,06/21/24,Small Business,Real Estate,Other,Professional,149,24,4,78,62,,0
+CUST_00221,02/12/24,Startup,Retail,Canada,Professional,149,1,0,19,34,,3
+CUST_00222,06/08/24,Small Business,Manufacturing,Australia,Basic,49,1,8,15,37,,3
+CUST_00223,05/20/24,Small Business,Technology,Australia,Business,399,12,8,22,97,,2
+CUST_00224,02/05/23,Mid-Market,Manufacturing,Canada,Basic,49,36,8,74,32,,0
+CUST_00225,11/15/24,Small Business,Real Estate,USA,Basic,49,24,10,29,82,,3
+CUST_00226,01/20/23,Small Business,Manufacturing,USA,Basic,49,24,7,66,59,10/06/25,0
+CUST_00227,11/17/23,Mid-Market,Healthcare,UK,Basic,49,12,9,55,50,,0
+CUST_00228,05/26/24,Enterprise,Technology,Other,Business,399,1,2,17,72,,2
+CUST_00229,02/04/24,Mid-Market,Finance,Other,Professional,149,12,0,19,85,,3
+CUST_00230,10/15/24,Startup,Healthcare,Other,Basic,49,12,10,82,-18,,1
+CUST_00231,04/15/24,Mid-Market,Finance,UK,Professional,149,12,11,76,93,,0
+CUST_00232,05/23/23,Startup,Retail,Other,Business,399,12,11,20,57,,2
+CUST_00233,04/02/23,Enterprise,Finance,Canada,Business,399,36,7,21,-20,,2
+CUST_00234,12/20/23,Mid-Market,Manufacturing,UK,Professional,149,36,6,19,-16,,1
+CUST_00235,02/20/23,Mid-Market,Finance,Canada,Business,399,1,4,34,-21,,2
+CUST_00236,10/26/24,Enterprise,Real Estate,UK,Business,399,12,9,58,10,,2
+CUST_00237,11/28/24,Startup,Healthcare,Other,Professional,149,36,6,58,42,,0
+CUST_00238,07/28/24,Mid-Market,Healthcare,Canada,Basic,49,1,9,98,21,,0
+CUST_00239,07/09/23,Startup,Finance,Canada,Basic,49,12,3,20,97,,3
+CUST_00240,05/05/23,Mid-Market,Healthcare,Canada,Business,399,24,8,71,-3,,2
+CUST_00241,05/30/23,Small Business,Real Estate,UK,Basic,49,36,10,45,34,,3
+CUST_00242,11/10/23,Mid-Market,Healthcare,Australia,Business,399,1,9,48,-14,,2
+CUST_00243,07/23/24,Enterprise,Finance,Other,Basic,49,24,1,62,64,,0
+CUST_00244,12/08/23,Enterprise,Technology,Canada,Basic,49,12,8,99,32,,0
+CUST_00245,11/01/23,Startup,Technology,Australia,Basic,49,12,8,87,7,,1
+CUST_00246,11/22/24,Mid-Market,Retail,Other,Basic,49,12,4,65,39,,0
+CUST_00247,11/12/24,Startup,Healthcare,Other,Business,399,36,10,10,73,,2
+CUST_00248,02/23/23,Startup,Finance,Canada,Business,399,1,0,65,22,,2
+CUST_00249,03/19/24,Small Business,Healthcare,Canada,Business,399,24,6,13,88,,2
+CUST_00250,09/04/24,Small Business,Manufacturing,UK,Professional,149,1,9,39,43,12/28/25,3
+CUST_00251,09/21/23,Enterprise,Real Estate,Australia,Basic,49,36,9,21,23,,3
+CUST_00252,02/22/23,Startup,Healthcare,Australia,Professional,149,1,3,44,-11,,1
+CUST_00253,07/25/24,Enterprise,Healthcare,Canada,Professional,149,36,8,86,48,,0
+CUST_00254,09/11/24,Mid-Market,Technology,Other,Professional,149,12,5,61,0,,1
+CUST_00255,01/05/23,Startup,Real Estate,Canada,Basic,49,24,2,40,27,,3
+CUST_00256,04/13/23,Startup,Finance,Other,Professional,149,12,5,96,74,,0
+CUST_00257,07/15/23,Mid-Market,Healthcare,Other,Basic,49,1,9,77,-21,03/25/25,1
+CUST_00258,12/16/23,Mid-Market,Technology,Canada,Business,399,12,5,61,-21,,2
+CUST_00259,02/16/23,Enterprise,Retail,USA,Business,399,24,4,89,8,,2
+CUST_00260,10/17/24,Enterprise,Real Estate,Australia,Basic,49,12,1,16,6,,3
+CUST_00261,09/26/23,Mid-Market,Technology,Other,Professional,149,24,9,31,88,,3
+CUST_00262,01/05/24,Enterprise,Technology,Other,Professional,149,24,9,84,36,,0
+CUST_00263,09/27/24,Mid-Market,Technology,USA,Basic,49,12,1,65,12,,1
+CUST_00264,04/16/23,Startup,Healthcare,UK,Business,399,36,6,67,21,08/30/25,2
+CUST_00265,10/31/24,Startup,Healthcare,USA,Business,399,1,1,73,70,,2
+CUST_00266,10/20/24,Small Business,Retail,USA,Basic,49,36,11,21,25,,3
+CUST_00267,10/18/24,Startup,Manufacturing,Other,Basic,49,36,5,16,45,04/26/25,3
+CUST_00268,04/30/23,Mid-Market,Manufacturing,Australia,Basic,49,12,4,64,37,04/19/25,0
+CUST_00269,08/26/24,Enterprise,Manufacturing,USA,Basic,49,1,3,71,75,,0
+CUST_00270,02/27/23,Small Business,Real Estate,UK,Basic,49,1,6,99,94,,0
+CUST_00271,12/12/23,Enterprise,Real Estate,Canada,Business,399,36,7,82,61,,2
+CUST_00272,04/18/24,Mid-Market,Retail,USA,Basic,49,12,3,86,-8,08/09/25,1
+CUST_00273,04/27/23,Startup,Real Estate,USA,Basic,49,1,0,64,78,,0
+CUST_00274,05/07/23,Small Business,Manufacturing,UK,Business,399,36,0,45,30,,2
+CUST_00275,01/28/24,Mid-Market,Manufacturing,Australia,Professional,149,1,0,98,13,,0
+CUST_00276,10/02/24,Small Business,Technology,USA,Basic,49,12,10,33,-15,,1
+CUST_00277,02/27/23,Small Business,Real Estate,USA,Basic,49,12,0,53,-9,02/10/25,1
+CUST_00278,09/25/24,Startup,Healthcare,Australia,Basic,49,12,4,26,26,05/27/25,3
+CUST_00279,05/27/24,Mid-Market,Healthcare,UK,Professional,149,1,3,11,31,,3
+CUST_00280,04/06/23,Enterprise,Technology,USA,Basic,49,24,8,22,76,,3
+CUST_00281,09/29/24,Small Business,Technology,Australia,Professional,149,1,2,40,40,,3
+CUST_00282,04/28/23,Small Business,Technology,USA,Business,399,24,6,37,59,,2
+CUST_00283,07/13/24,Enterprise,Healthcare,Canada,Basic,49,12,10,69,41,,0
+CUST_00284,08/23/24,Mid-Market,Manufacturing,Other,Business,399,36,7,36,39,04/22/25,2
+CUST_00285,05/02/24,Small Business,Technology,Canada,Business,399,24,5,24,-1,,2
+CUST_00286,08/25/23,Small Business,Retail,USA,Basic,49,12,11,88,72,,0
+CUST_00287,09/29/23,Small Business,Technology,UK,Business,399,12,9,42,1,04/13/25,2
+CUST_00288,07/08/23,Mid-Market,Finance,Other,Professional,149,24,0,29,55,,3
+CUST_00289,03/22/24,Mid-Market,Technology,Canada,Business,399,36,7,51,26,,2
+CUST_00290,08/03/24,Enterprise,Healthcare,Australia,Professional,149,12,9,21,78,02/15/25,3
+CUST_00291,09/04/23,Mid-Market,Real Estate,UK,Professional,149,24,2,82,-22,,1
+CUST_00292,03/17/23,Mid-Market,Technology,Canada,Professional,149,36,7,32,0,,1
+CUST_00293,06/03/23,Startup,Real Estate,Australia,Business,399,36,11,81,40,11/20/25,2
+CUST_00294,10/17/24,Enterprise,Finance,USA,Professional,149,12,3,23,-18,09/28/25,1
+CUST_00295,03/10/24,Small Business,Retail,Australia,Professional,149,1,7,34,4,,1
+CUST_00296,03/27/23,Mid-Market,Real Estate,Canada,Business,399,1,10,86,-10,,2
+CUST_00297,11/27/24,Small Business,Manufacturing,Canada,Basic,49,12,0,94,33,,0
+CUST_00298,10/12/23,Small Business,Technology,USA,Basic,49,36,2,40,64,,3
+CUST_00299,08/08/23,Startup,Finance,Australia,Basic,49,12,5,63,3,07/14/25,1
+CUST_00300,03/10/23,Mid-Market,Finance,Australia,Basic,49,24,8,14,90,,3
+CUST_00301,02/16/23,Enterprise,Real Estate,USA,Basic,49,1,1,22,-16,,1
+CUST_00302,04/04/23,Mid-Market,Retail,Australia,Business,399,24,10,37,89,,2
+CUST_00303,03/28/24,Small Business,Healthcare,USA,Basic,49,12,0,52,65,,3
+CUST_00304,07/23/23,Enterprise,Technology,UK,Professional,149,12,9,98,-25,,1
+CUST_00305,08/06/23,Mid-Market,Finance,Canada,Basic,49,36,2,56,78,,0
+CUST_00306,04/18/24,Small Business,Retail,UK,Business,399,36,3,80,66,10/07/25,2
+CUST_00307,03/07/24,Small Business,Manufacturing,Other,Business,399,36,10,47,1,,2
+CUST_00308,12/07/23,Startup,Finance,Other,Basic,49,24,4,76,52,,0
+CUST_00309,07/04/24,Startup,Retail,Other,Business,399,36,2,71,87,,2
+CUST_00310,09/03/24,Startup,Healthcare,USA,Basic,49,12,9,48,48,,3
+CUST_00311,10/16/23,Small Business,Healthcare,Australia,Business,399,36,10,46,47,,2
+CUST_00312,09/11/23,Mid-Market,Finance,UK,Basic,49,1,1,95,76,,0
+CUST_00313,12/23/23,Startup,Finance,UK,Business,399,36,1,17,95,,2
+CUST_00314,01/23/23,Mid-Market,Real Estate,UK,Basic,49,24,6,90,-16,10/10/25,1
+CUST_00315,06/05/24,Startup,Technology,UK,Professional,149,1,8,61,42,,0
+CUST_00316,04/10/23,Enterprise,Retail,Other,Professional,149,1,9,42,70,,3
+CUST_00317,06/29/23,Enterprise,Finance,UK,Basic,49,1,1,90,67,,0
+CUST_00318,08/11/23,Startup,Technology,Australia,Basic,49,24,6,51,-5,,1
+CUST_00319,10/20/24,Small Business,Real Estate,Other,Basic,49,12,6,85,61,,0
+CUST_00320,03/17/24,Startup,Technology,UK,Basic,49,36,10,36,94,,3
+CUST_00321,08/30/24,Startup,Finance,USA,Professional,149,1,6,17,42,,3
+CUST_00322,11/21/23,Small Business,Healthcare,Canada,Basic,49,1,2,32,92,,3
+CUST_00323,05/30/24,Enterprise,Retail,Canada,Basic,49,1,11,73,22,,0
+CUST_00324,01/16/23,Mid-Market,Retail,Canada,Basic,49,12,6,29,47,02/09/25,3
+CUST_00325,12/02/23,Startup,Healthcare,Other,Business,399,12,0,25,61,,2
+CUST_00326,09/15/23,Small Business,Finance,UK,Basic,49,24,9,26,57,,3
+CUST_00327,05/11/24,Startup,Retail,Other,Basic,49,12,0,89,-18,,1
+CUST_00328,06/09/23,Small Business,Finance,Australia,Basic,49,36,4,28,12,07/08/25,3
+CUST_00329,04/19/24,Mid-Market,Real Estate,USA,Basic,49,24,1,17,45,,3
+CUST_00330,10/25/24,Mid-Market,Finance,USA,Business,399,24,8,47,20,,2
+CUST_00331,11/20/24,Enterprise,Technology,Canada,Basic,49,36,6,47,-12,,1
+CUST_00332,11/05/24,Small Business,Healthcare,Canada,Basic,49,36,3,62,91,,0
+CUST_00333,01/15/24,Small Business,Finance,Canada,Professional,149,36,3,99,-7,,1
+CUST_00334,06/28/24,Enterprise,Real Estate,UK,Professional,149,24,1,40,-5,,1
+CUST_00335,11/21/24,Enterprise,Manufacturing,Australia,Basic,49,24,4,53,89,06/13/25,3
+CUST_00336,03/02/24,Small Business,Healthcare,Australia,Professional,149,24,3,69,51,,0
+CUST_00337,09/04/24,Enterprise,Retail,Australia,Business,399,36,11,85,69,,2
+CUST_00338,09/25/23,Mid-Market,Technology,Australia,Basic,49,36,0,26,-14,,1
+CUST_00339,07/30/24,Startup,Retail,Canada,Professional,149,1,11,88,37,01/24/25,0
+CUST_00340,02/21/24,Mid-Market,Real Estate,USA,Professional,149,12,7,82,13,,1
+CUST_00341,06/17/23,Enterprise,Real Estate,Canada,Basic,49,1,2,48,30,01/24/25,3
+CUST_00342,02/12/23,Small Business,Retail,Australia,Basic,49,36,5,51,92,,3
+CUST_00343,07/09/24,Small Business,Healthcare,Canada,Basic,49,24,3,57,62,,0
+CUST_00344,10/12/23,Mid-Market,Retail,Australia,Business,399,36,8,21,43,,2
+CUST_00345,02/01/24,Small Business,Finance,Other,Business,399,12,6,98,36,,2
+CUST_00346,01/12/23,Enterprise,Retail,USA,Professional,149,1,8,27,80,,3
+CUST_00347,08/29/24,Mid-Market,Technology,Other,Basic,49,1,9,88,-29,,1
+CUST_00348,10/29/23,Small Business,Technology,UK,Professional,149,24,2,15,58,,3
+CUST_00349,09/10/23,Startup,Manufacturing,Canada,Professional,149,1,0,52,-5,,1
+CUST_00350,05/13/24,Startup,Technology,UK,Basic,49,1,4,44,68,,3
+CUST_00351,02/04/23,Enterprise,Retail,Canada,Basic,49,36,2,63,-4,,1
+CUST_00352,03/31/23,Small Business,Technology,Other,Business,399,1,5,71,58,,2
+CUST_00353,08/27/24,Enterprise,Healthcare,Australia,Basic,49,1,7,78,-30,,1
+CUST_00354,08/24/24,Mid-Market,Technology,Australia,Business,399,1,10,91,72,,2
+CUST_00355,02/22/24,Startup,Finance,Canada,Basic,49,24,3,25,10,01/04/25,3
+CUST_00356,04/25/23,Mid-Market,Healthcare,Australia,Basic,49,24,4,17,20,,3
+CUST_00357,09/08/24,Small Business,Manufacturing,Other,Basic,49,36,4,98,-16,,1
+CUST_00358,07/15/23,Enterprise,Finance,Australia,Basic,49,1,3,99,-23,11/19/25,1
+CUST_00359,05/15/24,Enterprise,Retail,Other,Business,399,24,3,95,7,10/17/25,2
+CUST_00360,09/17/24,Enterprise,Retail,UK,Basic,49,24,3,40,83,,3
+CUST_00361,05/07/24,Mid-Market,Retail,Other,Business,399,36,3,19,52,06/30/25,2
+CUST_00362,03/16/23,Startup,Finance,USA,Professional,149,12,3,65,25,09/05/25,1
+CUST_00363,02/17/24,Mid-Market,Finance,USA,Business,399,1,4,85,72,,2
+CUST_00364,01/11/24,Mid-Market,Finance,USA,Basic,49,24,1,79,71,,0
+CUST_00365,02/24/24,Small Business,Healthcare,Canada,Business,399,36,1,29,47,,2
+CUST_00366,10/04/23,Small Business,Real Estate,Canada,Professional,149,36,8,14,52,,3
+CUST_00367,11/06/24,Small Business,Healthcare,Canada,Basic,49,36,1,32,-1,,1
+CUST_00368,01/29/24,Startup,Retail,Other,Basic,49,24,5,18,-26,,1
+CUST_00369,04/01/24,Startup,Real Estate,Canada,Business,399,1,1,67,88,,2
+CUST_00370,07/11/23,Small Business,Technology,UK,Business,399,12,4,68,0,,2
+CUST_00371,11/19/24,Small Business,Retail,USA,Basic,49,1,3,89,-8,,1
+CUST_00372,04/09/23,Startup,Manufacturing,Other,Professional,149,36,11,63,17,,1
+CUST_00373,07/01/24,Enterprise,Healthcare,USA,Business,399,36,6,55,78,,2
+CUST_00374,04/06/23,Startup,Finance,Canada,Business,399,12,6,31,9,,2
+CUST_00375,10/25/24,Startup,Healthcare,Other,Business,399,1,5,73,-25,,2
+CUST_00376,10/24/24,Startup,Finance,Australia,Professional,149,36,9,17,7,04/26/25,3
+CUST_00377,07/09/23,Small Business,Real Estate,UK,Basic,49,36,4,29,69,,3
+CUST_00378,02/06/23,Enterprise,Manufacturing,Canada,Basic,49,1,0,60,-4,,1
+CUST_00379,01/04/24,Startup,Real Estate,Canada,Basic,49,36,11,87,38,,0
+CUST_00380,11/25/24,Small Business,Manufacturing,UK,Professional,149,1,2,48,26,,1
+CUST_00381,06/08/24,Mid-Market,Healthcare,UK,Professional,149,36,8,46,-14,,1
+CUST_00382,10/06/23,Mid-Market,Finance,Australia,Basic,49,1,0,59,40,10/06/25,0
+CUST_00383,08/05/23,Startup,Real Estate,Canada,Business,399,12,4,43,16,12/31/25,2
+CUST_00384,09/30/23,Mid-Market,Manufacturing,Canada,Professional,149,36,1,84,48,,0
+CUST_00385,03/03/23,Enterprise,Retail,USA,Professional,149,12,3,42,79,,3
+CUST_00386,08/18/24,Mid-Market,Retail,Other,Basic,49,36,10,40,-18,03/10/25,1
+CUST_00387,12/08/23,Mid-Market,Real Estate,Other,Professional,149,36,0,63,93,,0
+CUST_00388,02/01/24,Enterprise,Finance,USA,Basic,49,24,2,53,78,,3
+CUST_00389,11/29/24,Startup,Real Estate,Other,Basic,49,1,9,43,59,12/17/25,3
+CUST_00390,01/19/23,Startup,Healthcare,UK,Basic,49,12,6,80,55,,0
+CUST_00391,06/26/23,Enterprise,Manufacturing,Other,Basic,49,12,9,71,61,,0
+CUST_00392,09/03/24,Enterprise,Healthcare,Other,Basic,49,12,2,32,-7,,1
+CUST_00393,01/31/24,Enterprise,Retail,USA,Professional,149,1,3,55,42,,0
+CUST_00394,03/20/24,Mid-Market,Manufacturing,Australia,Basic,49,24,1,65,-27,,1
+CUST_00395,08/21/23,Enterprise,Real Estate,Other,Professional,149,12,2,16,82,,3
+CUST_00396,03/17/23,Small Business,Healthcare,Other,Basic,49,1,8,98,15,,0
+CUST_00397,09/22/23,Mid-Market,Technology,Australia,Business,399,36,2,70,-13,,2
+CUST_00398,03/30/24,Startup,Finance,USA,Business,399,12,10,12,12,,2
+CUST_00399,01/19/24,Startup,Finance,Australia,Basic,49,12,4,47,62,,3
+CUST_00400,07/17/24,Startup,Technology,USA,Basic,49,24,1,93,72,,0
+CUST_00401,05/20/24,Mid-Market,Retail,UK,Basic,49,12,3,43,93,,3
+CUST_00402,01/02/24,Small Business,Manufacturing,USA,Professional,149,12,11,53,-21,09/11/25,1
+CUST_00403,05/24/23,Enterprise,Finance,UK,Professional,149,36,6,39,42,,3
+CUST_00404,03/10/23,Enterprise,Technology,UK,Basic,49,1,6,26,0,06/30/25,1
+CUST_00405,04/09/23,Startup,Real Estate,USA,Professional,149,1,11,68,29,,0
+CUST_00406,01/31/24,Startup,Technology,Canada,Basic,49,24,2,19,87,,3
+CUST_00407,01/25/23,Mid-Market,Retail,USA,Basic,49,36,4,93,-17,,1
+CUST_00408,04/13/24,Small Business,Retail,Other,Professional,149,1,0,27,-29,11/14/25,1
+CUST_00409,04/28/24,Enterprise,Healthcare,Other,Basic,49,36,9,54,-7,,1
+CUST_00410,07/18/24,Mid-Market,Finance,Canada,Professional,149,1,9,68,33,,0
+CUST_00411,05/31/23,Enterprise,Healthcare,UK,Basic,49,36,9,71,69,,0
+CUST_00412,05/24/23,Startup,Technology,Canada,Business,399,24,10,68,83,,2
+CUST_00413,07/22/24,Enterprise,Manufacturing,Other,Basic,49,12,0,58,-7,,1
+CUST_00414,02/08/23,Small Business,Manufacturing,Canada,Basic,49,24,4,72,60,06/18/25,0
+CUST_00415,04/19/23,Small Business,Retail,USA,Professional,149,1,9,96,-5,,1
+CUST_00416,11/23/24,Startup,Manufacturing,Canada,Basic,49,24,8,41,34,,3
+CUST_00417,02/11/23,Small Business,Manufacturing,UK,Business,399,12,0,19,89,,2
+CUST_00418,07/05/23,Small Business,Manufacturing,USA,Professional,149,24,0,20,-27,,1
+CUST_00419,02/02/24,Mid-Market,Technology,Australia,Professional,149,1,3,79,-30,,1
+CUST_00420,08/11/23,Enterprise,Manufacturing,Other,Professional,149,1,3,71,19,,1
+CUST_00421,09/25/24,Startup,Real Estate,Other,Business,399,24,1,56,79,,2
+CUST_00422,05/13/23,Startup,Manufacturing,Canada,Business,399,12,8,43,43,11/09/25,2
+CUST_00423,06/12/23,Startup,Manufacturing,USA,Professional,149,24,8,26,31,,3
+CUST_00424,08/03/23,Startup,Healthcare,Australia,Professional,149,12,1,63,50,,0
+CUST_00425,08/23/23,Startup,Technology,USA,Basic,49,36,8,85,25,,0
+CUST_00426,10/19/24,Small Business,Retail,Other,Basic,49,12,5,94,80,09/06/25,0
+CUST_00427,08/10/24,Mid-Market,Healthcare,USA,Professional,149,36,7,49,-10,,1
+CUST_00428,01/09/23,Startup,Finance,Australia,Basic,49,24,9,28,-22,,1
+CUST_00429,03/15/23,Mid-Market,Technology,Canada,Basic,49,12,3,76,39,07/07/25,0
+CUST_00430,05/06/24,Mid-Market,Real Estate,UK,Basic,49,36,1,91,98,,0
+CUST_00431,09/10/23,Small Business,Technology,USA,Basic,49,36,1,62,87,,0
+CUST_00432,08/18/23,Startup,Finance,UK,Professional,149,36,8,73,25,,0
+CUST_00433,06/02/24,Small Business,Finance,Other,Business,399,1,0,92,0,02/23/25,2
+CUST_00434,06/23/23,Startup,Finance,Canada,Basic,49,24,11,56,6,,1
+CUST_00435,10/14/24,Small Business,Retail,Canada,Professional,149,36,6,15,60,,3
+CUST_00436,06/17/23,Mid-Market,Manufacturing,USA,Business,399,12,10,25,83,,2
+CUST_00437,06/19/23,Startup,Technology,Canada,Basic,49,36,2,81,97,,0
+CUST_00438,01/28/24,Enterprise,Manufacturing,USA,Business,399,1,2,27,91,,2
+CUST_00439,09/25/24,Mid-Market,Manufacturing,USA,Basic,49,24,1,61,38,,0
+CUST_00440,07/13/23,Enterprise,Real Estate,UK,Basic,49,1,9,57,5,,1
+CUST_00441,05/31/24,Mid-Market,Finance,Canada,Business,399,1,5,52,1,,2
+CUST_00442,01/29/23,Small Business,Retail,USA,Basic,49,1,9,48,33,,3
+CUST_00443,06/14/23,Startup,Real Estate,UK,Professional,149,12,1,58,17,,1
+CUST_00444,02/26/24,Mid-Market,Healthcare,Australia,Business,399,24,9,21,50,11/22/25,2
+CUST_00445,12/05/23,Small Business,Retail,UK,Basic,49,24,3,19,29,,3
+CUST_00446,10/09/24,Startup,Manufacturing,UK,Professional,149,12,9,80,-30,12/23/25,1
+CUST_00447,05/10/24,Startup,Retail,USA,Business,399,24,8,64,34,11/09/25,2
+CUST_00448,12/31/23,Mid-Market,Finance,Other,Basic,49,1,8,10,2,,3
+CUST_00449,12/08/23,Startup,Healthcare,Other,Business,399,24,5,58,7,,2
+CUST_00450,05/14/24,Mid-Market,Finance,Other,Professional,149,12,3,45,-6,,1
+CUST_00451,10/18/24,Startup,Healthcare,UK,Professional,149,1,6,30,28,,3
+CUST_00452,05/25/24,Enterprise,Real Estate,USA,Professional,149,12,0,46,70,,3
+CUST_00453,11/23/23,Small Business,Manufacturing,Canada,Basic,49,36,11,33,96,,3
+CUST_00454,08/05/23,Enterprise,Healthcare,UK,Business,399,1,3,64,10,,2
+CUST_00455,10/28/23,Mid-Market,Healthcare,UK,Business,399,1,4,34,26,,2
+CUST_00456,05/12/23,Enterprise,Healthcare,USA,Professional,149,24,7,16,17,,3
+CUST_00457,03/11/23,Mid-Market,Retail,Australia,Professional,149,1,11,90,41,,0
+CUST_00458,09/09/23,Startup,Real Estate,UK,Professional,149,12,1,80,25,,0
+CUST_00459,02/19/24,Startup,Retail,Australia,Basic,49,24,11,80,34,05/18/25,0
+CUST_00460,03/20/24,Mid-Market,Manufacturing,Australia,Professional,149,36,4,33,-19,,1
+CUST_00461,07/01/23,Enterprise,Healthcare,Other,Professional,149,12,5,20,38,,3
+CUST_00462,06/16/23,Startup,Real Estate,USA,Professional,149,36,4,82,58,,0
+CUST_00463,04/01/23,Small Business,Real Estate,Australia,Professional,149,36,8,21,-6,,1
+CUST_00464,06/14/24,Startup,Technology,USA,Basic,49,36,9,44,-30,,1
+CUST_00465,02/08/23,Small Business,Manufacturing,Other,Basic,49,1,0,72,18,06/17/25,1
+CUST_00466,05/06/23,Enterprise,Real Estate,USA,Basic,49,12,2,77,29,,0
+CUST_00467,03/26/24,Small Business,Healthcare,UK,Basic,49,12,1,66,-29,,1
+CUST_00468,06/22/23,Small Business,Healthcare,Australia,Professional,149,1,11,22,42,,3
+CUST_00469,10/14/24,Small Business,Real Estate,USA,Professional,149,24,2,32,79,04/13/25,3
+CUST_00470,08/08/23,Small Business,Retail,Canada,Professional,149,36,9,92,30,,0
+CUST_00471,09/29/24,Startup,Manufacturing,USA,Basic,49,12,8,48,-14,,1
+CUST_00472,02/27/23,Small Business,Healthcare,Australia,Professional,149,1,8,97,18,,0
+CUST_00473,10/21/24,Startup,Real Estate,Other,Basic,49,36,9,89,45,,0
+CUST_00474,04/20/24,Small Business,Healthcare,Other,Basic,49,24,1,21,12,,3
+CUST_00475,03/31/24,Mid-Market,Real Estate,Australia,Professional,149,24,2,43,26,03/26/25,3
+CUST_00476,12/27/23,Enterprise,Manufacturing,UK,Business,399,36,3,80,19,,2
+CUST_00477,01/01/23,Small Business,Real Estate,UK,Basic,49,24,8,84,6,11/13/25,1
+CUST_00478,01/22/24,Mid-Market,Technology,Other,Basic,49,12,2,40,15,,1
+CUST_00479,12/14/23,Small Business,Real Estate,Other,Basic,49,12,6,71,-16,,1
+CUST_00480,07/09/23,Small Business,Real Estate,Australia,Basic,49,12,11,22,49,07/31/25,3
+CUST_00481,05/19/24,Small Business,Manufacturing,UK,Professional,149,24,2,40,-7,,1
+CUST_00482,07/10/23,Mid-Market,Real Estate,Other,Basic,49,12,6,11,94,01/03/25,3
+CUST_00483,05/22/24,Enterprise,Manufacturing,UK,Professional,149,1,6,24,87,,3
+CUST_00484,01/04/24,Mid-Market,Technology,Other,Basic,49,12,8,66,49,,0
+CUST_00485,02/13/24,Enterprise,Manufacturing,USA,Basic,49,12,1,84,63,,0
+CUST_00486,04/27/23,Small Business,Healthcare,Canada,Basic,49,24,5,43,34,,3
+CUST_00487,05/14/23,Startup,Manufacturing,USA,Basic,49,12,8,77,57,,0
+CUST_00488,02/27/23,Small Business,Technology,Other,Basic,49,36,11,84,57,,0
+CUST_00489,07/09/24,Enterprise,Finance,Canada,Basic,49,1,11,38,95,,3
+CUST_00490,11/15/24,Mid-Market,Real Estate,Canada,Business,399,24,1,75,58,06/28/25,2
+CUST_00491,11/02/24,Small Business,Manufacturing,Other,Basic,49,1,1,25,30,,3
+CUST_00492,06/22/23,Mid-Market,Real Estate,Other,Business,399,36,4,48,-16,,2
+CUST_00493,05/29/23,Mid-Market,Retail,UK,Basic,49,24,9,86,63,,0
+CUST_00494,03/21/23,Mid-Market,Healthcare,Other,Business,399,24,9,46,20,,2
+CUST_00495,08/01/23,Small Business,Healthcare,Australia,Professional,149,12,11,90,-4,,1
+CUST_00496,07/22/23,Mid-Market,Retail,Other,Professional,149,1,9,30,43,,3
+CUST_00497,08/17/23,Mid-Market,Retail,Australia,Professional,149,36,7,53,30,12/08/25,1
+CUST_00498,11/06/24,Small Business,Manufacturing,Other,Professional,149,36,10,28,0,,1
+CUST_00499,08/15/23,Mid-Market,Retail,UK,Professional,149,24,8,80,-19,,1
+CUST_00500,10/20/24,Small Business,Finance,Australia,Professional,149,12,1,17,15,,3
+CUST_00501,06/15/24,Enterprise,Real Estate,USA,Professional,149,24,4,86,1,,1
+CUST_00502,03/16/24,Enterprise,Real Estate,Australia,Basic,49,24,6,75,30,,0
+CUST_00503,02/06/24,Enterprise,Technology,UK,Basic,49,24,5,50,15,,1
+CUST_00504,02/16/23,Mid-Market,Retail,Australia,Professional,149,24,5,84,54,,0
+CUST_00505,08/21/23,Startup,Retail,Other,Professional,149,36,6,97,49,,0
+CUST_00506,11/01/23,Startup,Finance,Other,Professional,149,36,2,79,-27,,1
+CUST_00507,06/09/24,Mid-Market,Healthcare,UK,Professional,149,24,2,70,21,10/30/25,1
+CUST_00508,05/23/23,Startup,Healthcare,Canada,Business,399,24,9,35,81,11/28/25,2
+CUST_00509,02/19/24,Small Business,Real Estate,Other,Basic,49,12,8,80,5,02/07/25,1
+CUST_00510,05/27/24,Startup,Real Estate,USA,Basic,49,24,7,92,23,,0
+CUST_00511,01/08/24,Mid-Market,Manufacturing,UK,Basic,49,36,4,79,88,,0
+CUST_00512,07/19/24,Mid-Market,Finance,Australia,Basic,49,1,5,38,96,,3
+CUST_00513,09/16/23,Small Business,Technology,Australia,Business,399,36,10,75,-14,,2
+CUST_00514,10/17/24,Enterprise,Technology,USA,Basic,49,12,11,28,44,,3
+CUST_00515,04/15/24,Mid-Market,Finance,Other,Professional,149,36,9,77,74,08/27/25,0
+CUST_00516,01/12/23,Small Business,Technology,UK,Basic,49,1,0,67,86,,0
+CUST_00517,11/26/23,Startup,Healthcare,USA,Professional,149,24,9,79,12,,1
+CUST_00518,12/24/23,Startup,Technology,Other,Professional,149,1,11,66,81,,0
+CUST_00519,02/12/24,Small Business,Technology,UK,Basic,49,24,0,46,84,,3
+CUST_00520,10/29/24,Small Business,Finance,Australia,Professional,149,24,3,70,-4,,1
+CUST_00521,01/08/24,Mid-Market,Finance,UK,Basic,49,36,1,39,6,,1
+CUST_00522,01/08/23,Startup,Technology,Canada,Basic,49,36,10,80,15,06/18/25,1
+CUST_00523,05/02/23,Small Business,Retail,UK,Basic,49,36,6,82,82,,0
+CUST_00524,12/14/23,Startup,Finance,Canada,Basic,49,12,1,34,4,,1
+CUST_00525,11/06/24,Small Business,Manufacturing,UK,Basic,49,36,9,74,49,,0
+CUST_00526,03/31/23,Startup,Manufacturing,Canada,Professional,149,12,1,15,49,12/09/25,3
+CUST_00527,10/09/24,Enterprise,Healthcare,Australia,Professional,149,36,4,27,90,,3
+CUST_00528,11/28/24,Mid-Market,Technology,Other,Professional,149,24,3,19,91,,3
+CUST_00529,11/12/23,Startup,Retail,Canada,Basic,49,12,7,20,50,,3
+CUST_00530,06/27/23,Enterprise,Healthcare,Canada,Professional,149,1,3,74,88,,0
+CUST_00531,06/23/24,Startup,Technology,Australia,Basic,49,12,11,86,27,,0
+CUST_00532,02/10/23,Startup,Finance,Canada,Basic,49,12,5,93,32,,0
+CUST_00533,05/16/24,Enterprise,Manufacturing,USA,Business,399,1,4,74,69,,2
+CUST_00534,05/25/23,Startup,Real Estate,Australia,Basic,49,12,10,61,35,11/10/25,0
+CUST_00535,07/20/23,Startup,Retail,USA,Professional,149,24,1,76,54,,0
+CUST_00536,04/05/24,Mid-Market,Real Estate,Australia,Professional,149,36,10,91,92,,0
+CUST_00537,07/11/24,Enterprise,Manufacturing,Canada,Basic,49,1,11,87,-29,,1
+CUST_00538,06/30/24,Enterprise,Real Estate,USA,Basic,49,36,7,40,75,,3
+CUST_00539,09/10/23,Small Business,Finance,Canada,Basic,49,24,1,26,77,,3
+CUST_00540,01/25/24,Startup,Technology,Australia,Business,399,1,8,64,41,,2
+CUST_00541,08/16/24,Mid-Market,Finance,Canada,Basic,49,36,8,45,95,,3
+CUST_00542,09/13/23,Startup,Real Estate,USA,Basic,49,36,2,35,26,,3
+CUST_00543,03/25/24,Startup,Finance,USA,Basic,49,24,3,62,50,,0
+CUST_00544,01/10/23,Small Business,Manufacturing,Canada,Professional,149,36,7,26,-12,,1
+CUST_00545,08/30/23,Startup,Retail,UK,Basic,49,24,8,95,-24,11/02/25,1
+CUST_00546,09/08/23,Mid-Market,Finance,Australia,Basic,49,12,2,34,23,,3
+CUST_00547,01/05/23,Mid-Market,Manufacturing,Australia,Professional,149,24,4,11,73,,3
+CUST_00548,04/29/23,Small Business,Retail,Canada,Business,399,12,10,95,55,,2
+CUST_00549,01/09/24,Startup,Technology,UK,Basic,49,1,7,14,51,,3
+CUST_00550,03/06/23,Mid-Market,Real Estate,USA,Basic,49,36,2,13,30,,3
+CUST_00551,05/26/23,Startup,Technology,Other,Basic,49,24,6,45,56,,3
+CUST_00552,08/12/23,Startup,Healthcare,Other,Professional,149,24,10,15,-29,,1
+CUST_00553,08/27/23,Startup,Manufacturing,Canada,Basic,49,36,7,30,0,,1
+CUST_00554,06/26/23,Small Business,Retail,UK,Professional,149,36,9,86,2,01/30/25,1
+CUST_00555,10/09/23,Startup,Finance,UK,Professional,149,1,10,98,49,,0
+CUST_00556,03/04/23,Mid-Market,Technology,Australia,Professional,149,1,2,35,-20,07/09/25,1
+CUST_00557,08/05/23,Startup,Retail,USA,Basic,49,24,1,64,97,,0
+CUST_00558,11/19/24,Mid-Market,Manufacturing,UK,Business,399,1,9,48,97,,2
+CUST_00559,04/05/24,Startup,Healthcare,Other,Professional,149,12,6,93,0,,1
+CUST_00560,09/01/24,Mid-Market,Technology,USA,Professional,149,1,11,42,95,,3
+CUST_00561,04/15/23,Mid-Market,Real Estate,USA,Basic,49,1,8,23,16,12/23/25,3
+CUST_00562,04/09/23,Startup,Retail,Canada,Business,399,24,0,65,76,,2
+CUST_00563,05/25/24,Startup,Real Estate,UK,Basic,49,12,2,90,-12,01/25/25,1
+CUST_00564,01/20/24,Mid-Market,Retail,Canada,Basic,49,1,4,30,50,,3
+CUST_00565,02/09/24,Enterprise,Retail,UK,Basic,49,12,2,55,92,,0
+CUST_00566,06/01/24,Small Business,Manufacturing,Australia,Professional,149,12,0,25,76,,3
+CUST_00567,04/20/24,Enterprise,Manufacturing,Canada,Basic,49,12,6,25,18,,3
+CUST_00568,10/06/24,Enterprise,Manufacturing,Canada,Basic,49,36,6,93,42,04/22/25,0
+CUST_00569,03/12/24,Startup,Finance,Other,Basic,49,36,9,38,19,,3
+CUST_00570,01/23/23,Small Business,Retail,Canada,Basic,49,36,11,17,50,,3
+CUST_00571,07/18/24,Enterprise,Technology,UK,Professional,149,36,7,97,64,,0
+CUST_00572,11/07/24,Startup,Real Estate,Other,Professional,149,24,4,12,-19,,1
+CUST_00573,04/02/24,Enterprise,Manufacturing,Canada,Basic,49,1,9,98,-8,,1
+CUST_00574,03/24/23,Enterprise,Manufacturing,Canada,Basic,49,36,11,28,23,,3
+CUST_00575,05/25/23,Startup,Real Estate,Australia,Professional,149,24,4,75,87,07/25/25,0
+CUST_00576,03/26/23,Startup,Real Estate,Canada,Basic,49,1,4,88,28,,0
+CUST_00577,03/19/23,Startup,Retail,USA,Basic,49,36,0,95,-28,,1
+CUST_00578,04/01/24,Small Business,Manufacturing,Other,Business,399,1,9,83,27,,2
+CUST_00579,01/01/23,Enterprise,Real Estate,USA,Professional,149,36,4,91,26,,0
+CUST_00580,02/20/23,Startup,Finance,Other,Basic,49,24,5,31,59,07/04/25,3
+CUST_00581,11/15/24,Mid-Market,Finance,Australia,Professional,149,12,11,55,24,,1
+CUST_00582,03/21/24,Enterprise,Manufacturing,Canada,Basic,49,12,0,22,14,,3
+CUST_00583,03/24/24,Mid-Market,Real Estate,Canada,Professional,149,1,10,42,-30,,1
+CUST_00584,05/02/24,Small Business,Retail,Canada,Basic,49,24,6,14,-10,,1
+CUST_00585,02/03/23,Startup,Retail,Other,Basic,49,12,0,99,-10,,1
+CUST_00586,12/14/23,Mid-Market,Retail,Canada,Basic,49,36,10,86,21,02/16/25,0
+CUST_00587,04/05/23,Small Business,Healthcare,USA,Business,399,12,1,36,51,,2
+CUST_00588,03/13/23,Startup,Manufacturing,Canada,Professional,149,1,1,87,36,08/16/25,0
+CUST_00589,07/04/24,Mid-Market,Retail,Australia,Basic,49,1,4,33,82,,3
+CUST_00590,06/03/23,Mid-Market,Finance,USA,Basic,49,24,9,76,13,,1
+CUST_00591,09/07/23,Small Business,Real Estate,Canada,Professional,149,1,6,72,-21,,1
+CUST_00592,11/04/24,Startup,Technology,Canada,Basic,49,12,0,57,33,,0
+CUST_00593,03/13/24,Startup,Technology,UK,Basic,49,12,9,72,38,02/08/25,0
+CUST_00594,04/28/23,Mid-Market,Retail,Other,Business,399,12,0,87,37,,2
+CUST_00595,11/02/23,Mid-Market,Technology,USA,Basic,49,12,0,21,-3,01/16/25,1
+CUST_00596,09/25/23,Mid-Market,Technology,UK,Professional,149,24,5,37,85,,3
+CUST_00597,02/23/23,Startup,Healthcare,Australia,Business,399,36,1,53,20,,2
+CUST_00598,08/24/23,Small Business,Finance,Other,Basic,49,36,0,52,-27,,1
+CUST_00599,01/24/24,Small Business,Finance,USA,Basic,49,24,5,26,48,,3
+CUST_00600,02/05/24,Startup,Healthcare,Canada,Basic,49,1,1,49,-14,,1
+CUST_00601,09/15/24,Enterprise,Healthcare,USA,Business,399,36,5,58,77,01/22/25,2
+CUST_00602,10/30/23,Small Business,Technology,Canada,Business,399,1,9,94,43,,2
+CUST_00603,07/26/23,Mid-Market,Manufacturing,Other,Professional,149,36,7,66,-8,,1
+CUST_00604,08/17/23,Enterprise,Real Estate,Canada,Basic,49,1,1,96,-13,,1
+CUST_00605,07/31/24,Enterprise,Real Estate,Australia,Professional,149,24,10,93,98,08/01/25,0
+CUST_00606,03/16/23,Small Business,Technology,Canada,Business,399,12,8,73,4,,2
+CUST_00607,03/10/24,Enterprise,Real Estate,Australia,Professional,149,1,7,84,33,,0
+CUST_00608,04/13/23,Enterprise,Healthcare,Other,Business,399,12,11,66,28,,2
+CUST_00609,02/26/24,Small Business,Finance,Other,Business,399,1,9,83,-30,,2
+CUST_00610,11/02/23,Small Business,Real Estate,USA,Professional,149,1,0,83,36,,0
+CUST_00611,04/08/23,Enterprise,Technology,Australia,Professional,149,1,6,79,6,,1
+CUST_00612,12/01/23,Mid-Market,Manufacturing,Australia,Basic,49,1,9,97,-2,,1
+CUST_00613,03/10/24,Startup,Technology,UK,Basic,49,1,5,85,58,,0
+CUST_00614,03/22/24,Enterprise,Retail,UK,Professional,149,12,5,52,69,,3
+CUST_00615,11/04/23,Enterprise,Technology,UK,Basic,49,1,5,32,91,,3
+CUST_00616,09/06/23,Mid-Market,Healthcare,Canada,Business,399,12,5,36,59,,2
+CUST_00617,06/15/23,Enterprise,Finance,UK,Business,399,24,9,67,-17,11/06/25,2
+CUST_00618,04/25/24,Enterprise,Finance,Australia,Professional,149,36,6,46,54,,3
+CUST_00619,12/01/23,Startup,Real Estate,Canada,Basic,49,1,11,15,-10,05/29/25,1
+CUST_00620,06/25/24,Startup,Healthcare,Other,Basic,49,36,2,74,-5,,1
+CUST_00621,04/16/23,Startup,Retail,USA,Basic,49,12,5,15,10,,3
+CUST_00622,07/16/24,Small Business,Healthcare,UK,Professional,149,24,2,59,91,,0
+CUST_00623,03/22/23,Small Business,Technology,Other,Professional,149,24,6,31,7,,1
+CUST_00624,05/13/23,Startup,Healthcare,Australia,Business,399,24,6,97,57,,2
+CUST_00625,05/18/23,Startup,Healthcare,USA,Basic,49,36,7,34,-20,,1
+CUST_00626,07/03/23,Small Business,Retail,Other,Business,399,12,1,88,-2,,2
+CUST_00627,02/05/24,Mid-Market,Technology,USA,Business,399,1,8,99,29,,2
+CUST_00628,11/26/23,Enterprise,Manufacturing,UK,Basic,49,1,4,81,30,,0
+CUST_00629,05/22/24,Enterprise,Manufacturing,Australia,Business,399,12,8,60,-9,,2
+CUST_00630,03/10/23,Startup,Finance,USA,Basic,49,36,9,97,47,,0
+CUST_00631,06/29/24,Mid-Market,Real Estate,Other,Basic,49,1,4,57,82,,0
+CUST_00632,02/22/23,Small Business,Healthcare,UK,Professional,149,12,6,79,92,08/29/25,0
+CUST_00633,03/25/24,Startup,Finance,UK,Basic,49,1,10,74,13,09/29/25,1
+CUST_00634,07/24/23,Mid-Market,Retail,Other,Professional,149,24,8,69,66,,0
+CUST_00635,05/06/23,Mid-Market,Manufacturing,Other,Professional,149,1,3,55,46,,0
+CUST_00636,02/12/23,Mid-Market,Healthcare,USA,Professional,149,36,1,45,24,,1
+CUST_00637,04/21/23,Small Business,Retail,Canada,Basic,49,12,8,67,20,,1
+CUST_00638,10/24/24,Small Business,Real Estate,UK,Professional,149,36,1,85,71,,0
+CUST_00639,07/02/23,Enterprise,Retail,USA,Professional,149,12,2,47,-2,,1
+CUST_00640,04/05/23,Enterprise,Healthcare,Other,Professional,149,24,9,20,38,,3
+CUST_00641,01/09/24,Mid-Market,Real Estate,USA,Basic,49,12,1,21,49,,3
+CUST_00642,06/03/24,Mid-Market,Retail,Other,Basic,49,1,2,51,0,,1
+CUST_00643,12/26/23,Small Business,Real Estate,Australia,Professional,149,1,5,48,81,,3
+CUST_00644,11/26/24,Enterprise,Healthcare,Other,Basic,49,24,2,80,15,02/28/25,1
+CUST_00645,10/08/23,Mid-Market,Healthcare,Other,Professional,149,12,9,20,66,,3
+CUST_00646,07/14/23,Enterprise,Real Estate,Other,Professional,149,24,7,45,21,,1
+CUST_00647,07/14/23,Enterprise,Technology,Canada,Professional,149,1,10,61,43,10/14/25,0
+CUST_00648,10/28/24,Mid-Market,Finance,Other,Professional,149,36,5,40,10,,1
+CUST_00649,04/03/23,Small Business,Retail,UK,Business,399,24,6,42,46,,2
+CUST_00650,11/02/24,Mid-Market,Retail,UK,Business,399,36,0,22,83,,2
+CUST_00651,03/02/23,Mid-Market,Technology,USA,Business,399,36,2,27,21,,2
+CUST_00652,09/25/24,Enterprise,Technology,Canada,Business,399,12,2,50,56,,2
+CUST_00653,02/20/23,Mid-Market,Technology,USA,Basic,49,24,1,67,78,,0
+CUST_00654,02/07/24,Small Business,Manufacturing,UK,Basic,49,36,6,65,38,07/21/25,0
+CUST_00655,01/05/23,Mid-Market,Manufacturing,UK,Professional,149,36,8,33,89,,3
+CUST_00656,04/10/24,Small Business,Real Estate,Australia,Basic,49,12,3,82,36,,0
+CUST_00657,08/26/24,Small Business,Manufacturing,Other,Basic,49,12,11,40,30,,3
+CUST_00658,11/12/24,Enterprise,Healthcare,UK,Basic,49,1,4,64,40,,0
+CUST_00659,06/17/24,Startup,Real Estate,USA,Professional,149,36,2,19,-1,,1
+CUST_00660,02/09/24,Startup,Retail,USA,Professional,149,1,10,69,65,,0
+CUST_00661,05/27/24,Enterprise,Finance,Other,Professional,149,36,8,11,25,,3
+CUST_00662,10/06/24,Mid-Market,Healthcare,Other,Professional,149,1,3,24,22,,3
+CUST_00663,08/21/23,Enterprise,Retail,Australia,Business,399,12,4,12,-24,02/01/25,2
+CUST_00664,06/07/24,Small Business,Retail,Canada,Basic,49,24,0,52,66,,3
+CUST_00665,12/12/23,Startup,Real Estate,USA,Business,399,12,10,40,82,,2
+CUST_00666,02/15/23,Enterprise,Technology,Other,Basic,49,1,11,79,94,,0
+CUST_00667,06/29/24,Mid-Market,Technology,USA,Business,399,1,1,76,90,06/11/25,2
+CUST_00668,03/19/23,Enterprise,Healthcare,Other,Professional,149,24,11,65,7,,1
+CUST_00669,03/14/23,Startup,Technology,UK,Basic,49,36,8,72,91,09/12/25,0
+CUST_00670,09/06/23,Enterprise,Retail,USA,Basic,49,1,1,84,-5,,1
+CUST_00671,02/16/23,Enterprise,Technology,UK,Basic,49,1,4,24,98,,3
+CUST_00672,05/01/23,Startup,Manufacturing,USA,Basic,49,1,7,19,-27,,1
+CUST_00673,08/02/23,Small Business,Technology,Canada,Basic,49,24,2,47,8,,1
+CUST_00674,08/27/23,Small Business,Retail,Australia,Professional,149,12,5,56,23,,1
+CUST_00675,02/25/23,Startup,Real Estate,UK,Professional,149,1,3,66,2,,1
+CUST_00676,12/16/23,Enterprise,Healthcare,Other,Professional,149,24,10,59,-11,,1
+CUST_00677,04/17/23,Startup,Finance,Canada,Business,399,1,6,80,-15,,2
+CUST_00678,02/17/23,Small Business,Technology,USA,Professional,149,36,9,24,96,09/11/25,3
+CUST_00679,07/26/24,Mid-Market,Retail,UK,Professional,149,24,2,27,56,,3
+CUST_00680,12/03/23,Enterprise,Finance,USA,Basic,49,1,5,91,51,01/09/25,0
+CUST_00681,01/26/23,Small Business,Finance,USA,Professional,149,24,11,97,31,,0
+CUST_00682,09/14/23,Enterprise,Manufacturing,USA,Basic,49,1,9,11,0,,3
+CUST_00683,01/08/23,Startup,Finance,Australia,Business,399,12,8,93,11,,2
+CUST_00684,09/16/24,Mid-Market,Real Estate,Australia,Business,399,1,10,52,-19,,2
+CUST_00685,09/10/23,Startup,Retail,Other,Professional,149,24,9,35,34,,3
+CUST_00686,11/22/24,Mid-Market,Retail,UK,Basic,49,36,0,80,42,,0
+CUST_00687,10/30/23,Enterprise,Technology,Canada,Business,399,36,2,47,84,,2
+CUST_00688,09/30/24,Enterprise,Technology,Canada,Professional,149,36,1,51,75,05/19/25,3
+CUST_00689,02/25/23,Startup,Technology,Canada,Basic,49,1,7,14,-15,01/10/25,1
+CUST_00690,06/09/24,Mid-Market,Real Estate,USA,Basic,49,12,6,20,47,,3
+CUST_00691,04/18/24,Mid-Market,Finance,Australia,Professional,149,1,1,74,94,08/02/25,0
+CUST_00692,01/28/23,Enterprise,Finance,UK,Basic,49,36,5,43,99,,3
+CUST_00693,03/19/23,Startup,Manufacturing,USA,Business,399,24,2,10,81,,2
+CUST_00694,08/04/23,Mid-Market,Real Estate,Australia,Basic,49,36,7,92,96,,0
+CUST_00695,01/21/24,Enterprise,Technology,Australia,Basic,49,24,9,11,-10,,1
+CUST_00696,12/31/23,Small Business,Healthcare,UK,Business,399,12,2,94,58,,2
+CUST_00697,10/27/24,Startup,Manufacturing,UK,Basic,49,24,9,29,16,,3
+CUST_00698,06/09/24,Small Business,Healthcare,UK,Professional,149,1,8,70,54,,0
+CUST_00699,11/29/24,Startup,Finance,USA,Basic,49,1,0,96,97,,0
+CUST_00700,11/08/23,Enterprise,Manufacturing,Other,Basic,49,1,4,30,41,,3
+CUST_00701,01/07/23,Mid-Market,Manufacturing,UK,Professional,149,24,2,97,11,,0
+CUST_00702,01/03/23,Mid-Market,Retail,Other,Professional,149,1,5,77,-22,,1
+CUST_00703,09/14/24,Mid-Market,Finance,USA,Professional,149,1,9,21,-6,,1
+CUST_00704,12/29/23,Startup,Finance,Other,Professional,149,1,1,31,-29,,1
+CUST_00705,05/22/24,Enterprise,Real Estate,Canada,Professional,149,12,8,29,-12,,1
+CUST_00706,10/01/23,Small Business,Manufacturing,Other,Basic,49,24,5,91,-11,09/30/25,1
+CUST_00707,05/20/24,Enterprise,Finance,UK,Basic,49,24,6,10,39,,3
+CUST_00708,01/15/23,Small Business,Manufacturing,USA,Business,399,36,4,39,-14,,2
+CUST_00709,07/11/23,Startup,Real Estate,UK,Professional,149,24,8,33,93,11/20/25,3
+CUST_00710,09/22/24,Startup,Real Estate,Canada,Professional,149,12,0,23,58,,3
+CUST_00711,04/29/24,Small Business,Retail,UK,Basic,49,24,4,45,63,,3
+CUST_00712,01/28/23,Small Business,Manufacturing,UK,Basic,49,12,10,78,53,,0
+CUST_00713,02/08/23,Small Business,Finance,UK,Professional,149,12,9,84,56,,0
+CUST_00714,09/30/23,Enterprise,Finance,Australia,Business,399,24,10,33,20,,2
+CUST_00715,08/19/23,Small Business,Manufacturing,Canada,Professional,149,36,5,69,51,,0
+CUST_00716,03/27/23,Startup,Manufacturing,UK,Business,399,1,6,64,-23,02/17/25,2
+CUST_00717,04/18/24,Startup,Manufacturing,UK,Professional,149,1,11,86,90,,0
+CUST_00718,05/06/23,Mid-Market,Technology,UK,Basic,49,24,3,89,-27,,1
+CUST_00719,06/20/24,Small Business,Finance,USA,Basic,49,24,11,33,55,,3
+CUST_00720,05/25/23,Enterprise,Real Estate,Australia,Basic,49,12,0,86,97,,0
+CUST_00721,06/08/24,Enterprise,Finance,USA,Basic,49,24,10,33,79,,3
+CUST_00722,07/31/23,Enterprise,Technology,Australia,Business,399,12,7,63,68,,2
+CUST_00723,01/25/23,Mid-Market,Manufacturing,UK,Basic,49,36,9,35,6,04/21/25,1
+CUST_00724,08/02/24,Startup,Retail,Canada,Professional,149,24,3,75,40,,0
+CUST_00725,01/29/24,Enterprise,Manufacturing,Other,Basic,49,1,2,89,2,,1
+CUST_00726,03/08/23,Startup,Manufacturing,Other,Basic,49,1,11,47,0,,1
+CUST_00727,08/21/23,Mid-Market,Technology,UK,Basic,49,24,6,74,94,,0
+CUST_00728,04/19/23,Small Business,Finance,USA,Basic,49,12,11,84,-19,,1
+CUST_00729,05/26/23,Small Business,Manufacturing,Canada,Professional,149,1,1,60,-20,,1
+CUST_00730,04/21/23,Small Business,Finance,Australia,Basic,49,12,7,44,57,,3
+CUST_00731,08/16/23,Enterprise,Healthcare,UK,Professional,149,24,5,52,41,,3
+CUST_00732,04/21/23,Small Business,Real Estate,Canada,Basic,49,24,6,38,1,06/02/25,1
+CUST_00733,04/14/24,Enterprise,Finance,Canada,Basic,49,1,4,46,26,,3
+CUST_00734,02/03/23,Mid-Market,Retail,Australia,Basic,49,24,8,90,55,05/03/25,0
+CUST_00735,09/14/24,Mid-Market,Real Estate,Canada,Professional,149,36,4,67,-12,,1
+CUST_00736,01/04/24,Enterprise,Retail,USA,Professional,149,36,10,63,85,,0
+CUST_00737,08/17/24,Startup,Manufacturing,USA,Basic,49,1,4,48,-17,,1
+CUST_00738,07/07/24,Small Business,Real Estate,USA,Basic,49,36,2,51,2,,1
+CUST_00739,02/29/24,Small Business,Finance,Canada,Professional,149,12,10,37,-21,,1
+CUST_00740,09/04/24,Small Business,Real Estate,USA,Basic,49,1,0,38,49,,3
+CUST_00741,06/01/24,Enterprise,Manufacturing,Australia,Basic,49,1,1,52,33,,3
+CUST_00742,11/22/24,Mid-Market,Technology,Canada,Business,399,12,7,12,37,,2
+CUST_00743,10/09/23,Small Business,Retail,Other,Professional,149,36,0,19,61,,3
+CUST_00744,11/16/23,Mid-Market,Manufacturing,Canada,Basic,49,36,6,68,94,12/23/25,0
+CUST_00745,03/18/24,Small Business,Technology,Australia,Business,399,36,4,23,49,,2
+CUST_00746,11/11/23,Small Business,Real Estate,Other,Professional,149,1,2,85,28,,0
+CUST_00747,01/12/24,Enterprise,Real Estate,Canada,Basic,49,1,11,56,66,,0
+CUST_00748,10/16/23,Startup,Manufacturing,USA,Professional,149,36,11,51,-12,04/12/25,1
+CUST_00749,03/12/24,Enterprise,Finance,UK,Professional,149,24,10,41,-9,08/29/25,1
+CUST_00750,10/23/24,Small Business,Real Estate,UK,Basic,49,36,6,41,-22,,1
+CUST_00751,10/04/23,Small Business,Finance,USA,Basic,49,12,8,51,-22,,1
+CUST_00752,08/04/24,Startup,Finance,UK,Basic,49,1,1,41,-4,,1
+CUST_00753,05/17/24,Mid-Market,Finance,UK,Professional,149,12,7,35,-14,,1
+CUST_00754,09/15/24,Mid-Market,Healthcare,USA,Basic,49,12,8,10,14,,3
+CUST_00755,05/30/24,Small Business,Technology,USA,Business,399,1,10,65,-23,,2
+CUST_00756,12/16/23,Mid-Market,Technology,Canada,Professional,149,24,2,11,94,,3
+CUST_00757,03/21/24,Small Business,Real Estate,Canada,Basic,49,36,1,90,92,,0
+CUST_00758,12/16/23,Startup,Real Estate,USA,Professional,149,12,6,39,2,11/17/25,1
+CUST_00759,08/29/24,Startup,Finance,Australia,Basic,49,1,4,80,-30,,1
+CUST_00760,10/25/24,Small Business,Healthcare,UK,Professional,149,12,4,61,-25,,1
+CUST_00761,05/17/23,Startup,Finance,Canada,Professional,149,36,9,18,10,,3
+CUST_00762,08/31/23,Enterprise,Healthcare,UK,Basic,49,24,4,31,-26,07/10/25,1
+CUST_00763,06/26/24,Enterprise,Finance,Other,Basic,49,24,3,43,49,,3
+CUST_00764,02/09/23,Startup,Retail,USA,Basic,49,24,4,58,-13,08/05/25,1
+CUST_00765,08/17/23,Small Business,Retail,Australia,Basic,49,1,3,10,51,02/20/25,3
+CUST_00766,07/01/24,Small Business,Manufacturing,Other,Basic,49,1,5,82,34,,0
+CUST_00767,08/11/23,Startup,Finance,Other,Basic,49,24,3,93,52,,0
+CUST_00768,01/06/23,Mid-Market,Real Estate,Other,Business,399,36,1,62,-6,10/19/25,2
+CUST_00769,11/18/23,Enterprise,Technology,USA,Basic,49,36,8,92,38,,0
+CUST_00770,04/12/24,Mid-Market,Manufacturing,Canada,Basic,49,1,1,49,51,03/22/25,3
+CUST_00771,03/16/23,Small Business,Real Estate,USA,Professional,149,24,8,54,86,03/29/25,0
+CUST_00772,01/04/23,Small Business,Retail,Canada,Basic,49,36,9,77,64,,0
+CUST_00773,10/07/24,Mid-Market,Finance,Other,Business,399,36,5,18,2,,2
+CUST_00774,04/28/23,Startup,Manufacturing,Other,Professional,149,36,8,31,80,07/13/25,3
+CUST_00775,08/28/24,Mid-Market,Finance,Australia,Professional,149,1,8,27,94,,3
+CUST_00776,05/18/24,Mid-Market,Retail,Canada,Basic,49,24,2,85,-15,,1
+CUST_00777,07/27/24,Enterprise,Manufacturing,Other,Basic,49,12,0,52,49,,3
+CUST_00778,03/16/24,Enterprise,Retail,UK,Basic,49,24,0,48,7,,1
+CUST_00779,07/13/23,Mid-Market,Healthcare,Australia,Business,399,24,2,82,47,04/14/25,2
+CUST_00780,01/27/24,Mid-Market,Retail,USA,Basic,49,1,4,15,32,09/28/25,3
+CUST_00781,01/26/23,Small Business,Finance,Australia,Basic,49,36,2,92,81,,0
+CUST_00782,03/10/24,Enterprise,Technology,UK,Business,399,36,11,57,58,,2
+CUST_00783,06/22/23,Enterprise,Retail,Canada,Basic,49,1,8,16,7,,3
+CUST_00784,10/27/23,Small Business,Real Estate,USA,Basic,49,1,8,89,21,04/06/25,0
+CUST_00785,10/06/24,Startup,Technology,USA,Basic,49,1,2,78,-2,,1
+CUST_00786,11/22/23,Enterprise,Healthcare,Canada,Business,399,1,2,25,45,,2
+CUST_00787,02/14/24,Enterprise,Manufacturing,Australia,Basic,49,1,11,10,33,,3
+CUST_00788,04/28/23,Startup,Manufacturing,Other,Professional,149,12,4,46,60,,3
+CUST_00789,08/13/23,Enterprise,Technology,Australia,Professional,149,24,1,92,58,07/17/25,0
+CUST_00790,06/15/24,Enterprise,Manufacturing,UK,Basic,49,24,5,46,-18,,1
+CUST_00791,04/23/23,Startup,Retail,Other,Professional,149,24,6,90,41,,0
+CUST_00792,05/20/23,Startup,Technology,Australia,Basic,49,36,8,73,-26,,1
+CUST_00793,07/12/24,Mid-Market,Finance,Canada,Basic,49,12,5,99,-19,01/01/25,1
+CUST_00794,01/01/23,Small Business,Retail,UK,Professional,149,24,2,95,-28,,1
+CUST_00795,03/31/23,Small Business,Retail,UK,Business,399,36,11,71,2,,2
+CUST_00796,10/15/24,Startup,Retail,UK,Professional,149,12,4,81,90,,0
+CUST_00797,11/16/23,Startup,Finance,Other,Professional,149,12,3,70,19,06/16/25,1
+CUST_00798,07/03/24,Enterprise,Healthcare,USA,Basic,49,36,4,42,-2,,1
+CUST_00799,05/19/23,Mid-Market,Real Estate,Other,Basic,49,12,7,75,8,,1
+CUST_00800,05/25/24,Mid-Market,Manufacturing,Australia,Basic,49,36,7,39,60,,3
+CUST_00801,09/16/23,Startup,Technology,USA,Basic,49,24,5,29,69,,3
+CUST_00802,11/03/24,Enterprise,Healthcare,Australia,Basic,49,36,0,69,-14,,1
+CUST_00803,11/20/24,Enterprise,Technology,USA,Basic,49,12,7,91,25,05/06/25,0
+CUST_00804,01/10/23,Small Business,Manufacturing,Other,Basic,49,24,7,83,15,,0
+CUST_00805,09/18/23,Small Business,Finance,UK,Basic,49,24,1,33,36,,3
+CUST_00806,10/11/24,Enterprise,Retail,Canada,Professional,149,1,3,13,36,,3
+CUST_00807,06/21/23,Small Business,Retail,UK,Business,399,1,11,46,-8,,2
+CUST_00808,01/13/23,Startup,Finance,Other,Basic,49,12,1,13,63,,3
+CUST_00809,06/17/23,Enterprise,Healthcare,USA,Business,399,36,3,86,23,11/09/25,2
+CUST_00810,10/03/24,Small Business,Healthcare,UK,Business,399,36,11,98,46,,2
+CUST_00811,08/18/24,Mid-Market,Technology,Other,Basic,49,12,9,86,-15,,1
+CUST_00812,11/17/23,Enterprise,Finance,Australia,Professional,149,24,6,27,10,,3
+CUST_00813,11/15/23,Enterprise,Healthcare,Canada,Professional,149,12,8,97,67,,0
+CUST_00814,09/04/24,Mid-Market,Finance,UK,Professional,149,12,7,75,97,,0
+CUST_00815,11/25/23,Startup,Manufacturing,USA,Basic,49,24,11,57,30,,1
+CUST_00816,07/03/24,Mid-Market,Retail,Australia,Professional,149,36,8,42,55,03/22/25,3
+CUST_00817,02/23/24,Enterprise,Retail,Other,Basic,49,12,7,67,87,,0
+CUST_00818,08/28/24,Startup,Retail,Canada,Professional,149,36,1,92,69,,0
+CUST_00819,04/05/23,Small Business,Finance,USA,Professional,149,12,6,82,18,09/08/25,0
+CUST_00820,08/03/24,Small Business,Finance,Other,Professional,149,24,1,37,-29,,1
+CUST_00821,11/14/23,Small Business,Technology,Other,Professional,149,24,11,44,89,,3
+CUST_00822,08/24/23,Enterprise,Retail,UK,Professional,149,1,10,19,92,,3
+CUST_00823,11/30/23,Mid-Market,Technology,UK,Basic,49,24,1,74,55,,0
+CUST_00824,01/11/24,Startup,Retail,USA,Basic,49,1,3,51,46,,3
+CUST_00825,04/03/24,Small Business,Technology,Other,Business,399,12,0,94,28,,2
+CUST_00826,05/17/23,Startup,Technology,UK,Basic,49,36,4,18,-19,,1
+CUST_00827,08/10/24,Enterprise,Manufacturing,Canada,Basic,49,24,5,69,-27,06/18/25,1
+CUST_00828,06/30/24,Small Business,Technology,Canada,Basic,49,24,8,24,86,,3
+CUST_00829,05/27/24,Enterprise,Finance,Other,Basic,49,24,9,66,64,,0
+CUST_00830,10/23/23,Mid-Market,Technology,UK,Business,399,12,7,78,94,,2
+CUST_00831,11/16/23,Enterprise,Retail,USA,Professional,149,1,1,31,10,,1
+CUST_00832,07/25/24,Enterprise,Technology,USA,Business,399,12,0,73,92,,2
+CUST_00833,12/15/23,Mid-Market,Healthcare,USA,Professional,149,36,1,50,-24,03/14/25,1
+CUST_00834,08/17/23,Startup,Real Estate,Canada,Basic,49,12,6,96,38,05/21/25,0
+CUST_00835,09/27/23,Mid-Market,Retail,UK,Basic,49,36,3,80,38,,0
+CUST_00836,10/18/23,Mid-Market,Healthcare,UK,Professional,149,24,9,65,50,03/11/25,0
+CUST_00837,06/14/23,Enterprise,Retail,Canada,Basic,49,36,4,32,-1,,1
+CUST_00838,01/05/23,Startup,Finance,USA,Business,399,36,11,34,42,,2
+CUST_00839,01/14/24,Small Business,Real Estate,USA,Business,399,1,6,15,-25,,2
+CUST_00840,03/19/23,Mid-Market,Real Estate,Other,Basic,49,36,2,43,58,09/19/25,3
+CUST_00841,02/14/24,Startup,Finance,Australia,Business,399,36,9,72,35,,2
+CUST_00842,07/27/24,Mid-Market,Real Estate,UK,Business,399,12,1,18,-21,,2
+CUST_00843,05/12/23,Mid-Market,Finance,UK,Professional,149,24,6,69,6,12/06/25,1
+CUST_00844,08/23/24,Mid-Market,Healthcare,UK,Basic,49,12,4,58,46,,0
+CUST_00845,02/11/23,Mid-Market,Manufacturing,Australia,Basic,49,12,0,60,46,,0
+CUST_00846,03/30/23,Enterprise,Retail,Other,Professional,149,24,0,69,1,,1
+CUST_00847,02/06/24,Startup,Finance,Australia,Basic,49,24,8,79,16,,1
+CUST_00848,10/23/23,Startup,Retail,USA,Basic,49,36,4,46,79,,3
+CUST_00849,10/22/23,Startup,Healthcare,USA,Professional,149,36,0,40,89,,3
+CUST_00850,09/07/24,Mid-Market,Manufacturing,UK,Basic,49,1,6,50,-21,,1
+CUST_00851,06/09/24,Enterprise,Healthcare,Canada,Professional,149,12,8,71,66,11/04/25,0
+CUST_00852,11/21/24,Mid-Market,Real Estate,UK,Business,399,24,10,67,-26,,2
+CUST_00853,09/28/24,Mid-Market,Retail,Canada,Business,399,36,0,23,46,,2
+CUST_00854,02/26/24,Startup,Manufacturing,Australia,Basic,49,24,9,45,-30,,1
+CUST_00855,01/23/23,Mid-Market,Real Estate,USA,Business,399,36,3,45,36,,2
+CUST_00856,07/28/24,Small Business,Manufacturing,Canada,Basic,49,1,2,88,-16,,1
+CUST_00857,05/23/23,Mid-Market,Real Estate,Australia,Basic,49,1,4,17,62,,3
+CUST_00858,10/26/24,Small Business,Healthcare,USA,Professional,149,24,6,35,-1,,1
+CUST_00859,05/25/23,Mid-Market,Finance,Canada,Basic,49,1,7,45,72,,3
+CUST_00860,08/13/23,Enterprise,Retail,UK,Basic,49,24,1,57,51,,0
+CUST_00861,05/17/24,Enterprise,Technology,UK,Professional,149,36,6,94,44,,0
+CUST_00862,09/07/24,Startup,Technology,UK,Basic,49,12,0,37,29,,3
+CUST_00863,04/14/23,Mid-Market,Healthcare,Australia,Basic,49,1,6,77,9,,1
+CUST_00864,02/08/23,Small Business,Retail,UK,Basic,49,36,7,71,43,,0
+CUST_00865,07/17/23,Small Business,Retail,Other,Professional,149,12,1,89,90,,0
+CUST_00866,10/07/24,Mid-Market,Healthcare,USA,Professional,149,12,8,95,-28,,1
+CUST_00867,08/01/24,Small Business,Retail,Australia,Basic,49,12,0,85,5,09/02/25,1
+CUST_00868,01/26/24,Enterprise,Finance,UK,Basic,49,36,5,89,12,,0
+CUST_00869,06/28/23,Small Business,Healthcare,USA,Basic,49,36,0,60,84,,0
+CUST_00870,07/07/24,Startup,Finance,Canada,Basic,49,24,2,51,78,01/03/25,3
+CUST_00871,03/23/24,Enterprise,Retail,UK,Professional,149,12,10,38,59,,3
+CUST_00872,05/14/24,Enterprise,Healthcare,USA,Basic,49,12,5,91,53,,0
+CUST_00873,01/15/23,Enterprise,Retail,Other,Basic,49,12,2,19,46,,3
+CUST_00874,09/14/24,Mid-Market,Healthcare,Canada,Professional,149,24,7,48,-26,,1
+CUST_00875,10/30/24,Mid-Market,Retail,Other,Professional,149,12,4,91,47,12/03/25,0
+CUST_00876,10/16/23,Enterprise,Finance,USA,Professional,149,36,1,10,60,,3
+CUST_00877,04/22/24,Mid-Market,Finance,Other,Basic,49,12,3,48,56,03/04/25,3
+CUST_00878,08/19/23,Small Business,Retail,USA,Basic,49,1,8,30,-17,,1
+CUST_00879,02/24/24,Mid-Market,Healthcare,USA,Basic,49,36,3,74,73,,0
+CUST_00880,06/06/23,Mid-Market,Technology,Other,Basic,49,24,9,24,52,,3
+CUST_00881,07/03/24,Enterprise,Finance,USA,Professional,149,12,9,13,23,,3
+CUST_00882,03/16/24,Startup,Finance,UK,Business,399,1,7,69,64,,2
+CUST_00883,04/07/23,Startup,Real Estate,USA,Professional,149,24,4,70,-22,02/18/25,1
+CUST_00884,02/15/24,Startup,Technology,Australia,Professional,149,24,10,29,22,,3
+CUST_00885,10/16/23,Small Business,Retail,USA,Basic,49,36,10,19,46,,3
+CUST_00886,09/11/23,Mid-Market,Healthcare,Australia,Professional,149,24,9,96,29,,0
+CUST_00887,07/15/23,Startup,Real Estate,USA,Basic,49,24,0,43,15,,1
+CUST_00888,08/20/24,Enterprise,Retail,USA,Professional,149,24,6,57,23,,1
+CUST_00889,06/05/24,Startup,Manufacturing,Other,Basic,49,24,2,42,43,,3
+CUST_00890,05/31/24,Startup,Finance,UK,Basic,49,12,9,70,81,,0
+CUST_00891,09/26/24,Mid-Market,Manufacturing,UK,Basic,49,12,7,19,64,,3
+CUST_00892,04/28/23,Mid-Market,Finance,Canada,Business,399,12,11,63,-8,,2
+CUST_00893,06/08/23,Mid-Market,Finance,Other,Basic,49,12,2,93,-4,03/17/25,1
+CUST_00894,08/16/23,Small Business,Manufacturing,Other,Basic,49,1,0,74,39,06/24/25,0
+CUST_00895,08/04/23,Small Business,Manufacturing,UK,Basic,49,12,4,86,78,,0
+CUST_00896,11/26/24,Startup,Retail,Other,Professional,149,24,1,10,46,,3
+CUST_00897,01/15/23,Mid-Market,Real Estate,UK,Professional,149,12,10,14,19,04/19/25,3
+CUST_00898,06/06/23,Startup,Real Estate,Other,Professional,149,12,3,89,93,,0
+CUST_00899,10/09/24,Enterprise,Manufacturing,USA,Basic,49,36,0,24,-12,07/02/25,1
+CUST_00900,09/18/23,Enterprise,Retail,UK,Professional,149,24,8,37,-30,,1
+CUST_00901,06/06/23,Mid-Market,Real Estate,UK,Basic,49,12,5,32,9,,1
+CUST_00902,02/16/23,Mid-Market,Retail,Australia,Business,399,12,7,26,-9,,2
+CUST_00903,11/20/23,Enterprise,Retail,Other,Professional,149,12,10,22,81,07/11/25,3
+CUST_00904,11/15/24,Mid-Market,Finance,Other,Basic,49,1,3,23,9,,3
+CUST_00905,05/10/23,Small Business,Real Estate,UK,Basic,49,12,8,20,7,,3
+CUST_00906,02/15/24,Small Business,Real Estate,USA,Basic,49,36,1,37,17,,3
+CUST_00907,04/05/23,Mid-Market,Finance,USA,Basic,49,24,8,51,44,,3
+CUST_00908,09/18/24,Enterprise,Manufacturing,USA,Basic,49,24,11,70,76,,0
+CUST_00909,10/19/23,Startup,Finance,Other,Professional,149,12,4,73,-23,,1
+CUST_00910,10/10/23,Mid-Market,Real Estate,Australia,Basic,49,12,5,40,55,03/06/25,3
+CUST_00911,03/10/23,Mid-Market,Real Estate,UK,Basic,49,12,2,90,37,,0
+CUST_00912,10/21/24,Startup,Manufacturing,Canada,Basic,49,24,3,82,44,,0
+CUST_00913,01/11/23,Mid-Market,Finance,Australia,Basic,49,24,5,19,59,,3
+CUST_00914,09/11/23,Startup,Healthcare,Canada,Business,399,1,6,17,99,,2
+CUST_00915,07/03/24,Enterprise,Healthcare,Australia,Basic,49,36,0,30,49,,3
+CUST_00916,05/14/23,Small Business,Manufacturing,USA,Professional,149,1,6,86,64,,0
+CUST_00917,01/23/23,Enterprise,Finance,Other,Business,399,36,0,68,39,,2
+CUST_00918,12/12/23,Small Business,Finance,Canada,Professional,149,1,4,59,59,12/03/25,0
+CUST_00919,10/29/23,Startup,Retail,Australia,Business,399,24,5,78,28,09/28/25,2
+CUST_00920,12/29/23,Small Business,Real Estate,Other,Basic,49,1,1,79,-3,,1
+CUST_00921,01/31/24,Enterprise,Technology,Canada,Business,399,36,9,39,41,04/10/25,2
+CUST_00922,08/06/23,Small Business,Manufacturing,UK,Basic,49,12,8,26,-17,,1
+CUST_00923,05/21/23,Startup,Technology,Australia,Basic,49,36,9,84,-7,,1
+CUST_00924,09/07/24,Small Business,Technology,UK,Professional,149,12,5,29,81,,3
+CUST_00925,07/29/23,Mid-Market,Manufacturing,USA,Business,399,24,6,57,13,,2
+CUST_00926,09/14/24,Enterprise,Finance,UK,Business,399,36,9,82,25,,2
+CUST_00927,09/07/24,Mid-Market,Manufacturing,UK,Basic,49,1,7,11,89,02/01/25,3
+CUST_00928,11/13/24,Startup,Technology,Australia,Basic,49,36,10,46,1,,1
+CUST_00929,04/04/24,Small Business,Real Estate,USA,Business,399,12,9,10,-6,12/18/25,2
+CUST_00930,12/22/23,Mid-Market,Real Estate,UK,Basic,49,24,0,13,85,,3
+CUST_00931,11/20/23,Mid-Market,Real Estate,Other,Professional,149,1,7,63,35,,0
+CUST_00932,05/13/23,Small Business,Finance,Canada,Business,399,36,3,34,11,05/08/25,2
+CUST_00933,05/07/23,Small Business,Healthcare,UK,Basic,49,12,9,12,45,,3
+CUST_00934,04/16/23,Enterprise,Manufacturing,USA,Basic,49,1,7,18,7,,3
+CUST_00935,08/26/24,Mid-Market,Real Estate,UK,Basic,49,24,5,95,30,,0
+CUST_00936,01/13/24,Mid-Market,Manufacturing,Canada,Basic,49,1,10,96,58,,0
+CUST_00937,02/20/23,Startup,Real Estate,USA,Business,399,24,8,85,-13,,2
+CUST_00938,01/29/23,Enterprise,Finance,Australia,Basic,49,1,10,83,39,,0
+CUST_00939,04/06/24,Startup,Healthcare,USA,Business,399,36,3,43,51,,2
+CUST_00940,10/23/23,Mid-Market,Healthcare,Australia,Basic,49,12,1,52,85,12/05/25,3
+CUST_00941,10/24/23,Startup,Real Estate,USA,Business,399,36,1,83,49,,2
+CUST_00942,02/11/24,Mid-Market,Finance,Canada,Basic,49,36,4,31,-16,,1
+CUST_00943,09/04/24,Mid-Market,Retail,Canada,Basic,49,24,9,79,-18,,1
+CUST_00944,02/09/24,Startup,Manufacturing,USA,Basic,49,24,8,11,88,02/12/25,3
+CUST_00945,12/12/23,Startup,Manufacturing,UK,Professional,149,24,11,75,12,,1
+CUST_00946,09/13/24,Small Business,Technology,Canada,Professional,149,36,2,41,26,,3
+CUST_00947,02/24/24,Small Business,Finance,Australia,Business,399,1,7,25,-14,,2
+CUST_00948,07/01/23,Small Business,Technology,Australia,Basic,49,1,3,85,1,,1
+CUST_00949,01/01/23,Mid-Market,Real Estate,Other,Basic,49,36,5,10,24,03/19/25,3
+CUST_00950,07/20/24,Startup,Technology,Australia,Professional,149,36,9,81,-18,,1
+CUST_00951,01/06/24,Enterprise,Healthcare,Other,Basic,49,12,5,57,16,,1
+CUST_00952,10/22/24,Mid-Market,Manufacturing,USA,Basic,49,24,2,59,56,,0
+CUST_00953,03/06/24,Enterprise,Technology,USA,Business,399,24,4,22,31,,2
+CUST_00954,11/05/23,Startup,Healthcare,USA,Business,399,36,11,24,-2,11/10/25,2
+CUST_00955,05/17/23,Mid-Market,Finance,UK,Business,399,36,2,62,-9,10/16/25,2
+CUST_00956,07/21/23,Enterprise,Technology,UK,Professional,149,1,10,53,34,,3
+CUST_00957,03/11/24,Enterprise,Real Estate,Other,Basic,49,36,10,17,-2,09/27/25,1
+CUST_00958,11/09/23,Small Business,Real Estate,Australia,Basic,49,1,0,83,17,,0
+CUST_00959,04/27/23,Small Business,Real Estate,Australia,Professional,149,36,6,55,-26,,1
+CUST_00960,10/27/24,Small Business,Manufacturing,USA,Business,399,12,3,78,70,,2
+CUST_00961,07/28/24,Mid-Market,Technology,Canada,Basic,49,12,6,28,40,,3
+CUST_00962,09/01/23,Startup,Finance,UK,Basic,49,1,2,47,35,,3
+CUST_00963,06/20/24,Startup,Technology,UK,Basic,49,24,11,20,41,06/11/25,3
+CUST_00964,08/24/24,Small Business,Manufacturing,USA,Professional,149,12,10,52,-6,,1
+CUST_00965,03/16/23,Small Business,Healthcare,UK,Business,399,1,4,29,29,07/08/25,2
+CUST_00966,01/21/24,Small Business,Manufacturing,USA,Professional,149,36,4,29,9,,1
+CUST_00967,07/29/23,Enterprise,Real Estate,Other,Basic,49,36,1,30,-24,09/04/25,1
+CUST_00968,04/19/24,Small Business,Healthcare,Australia,Business,399,1,10,91,15,,2
+CUST_00969,02/22/24,Enterprise,Real Estate,Canada,Professional,149,24,9,66,55,,0
+CUST_00970,12/13/23,Startup,Retail,Australia,Basic,49,1,11,59,-10,,1
+CUST_00971,06/12/24,Mid-Market,Manufacturing,Australia,Basic,49,1,1,83,-30,,1
+CUST_00972,10/01/24,Mid-Market,Manufacturing,Other,Basic,49,12,3,35,92,,3
+CUST_00973,06/28/23,Mid-Market,Finance,UK,Basic,49,1,3,39,94,,3
+CUST_00974,07/01/23,Mid-Market,Technology,Canada,Business,399,1,3,82,2,,2
+CUST_00975,10/25/24,Enterprise,Healthcare,UK,Basic,49,36,5,40,-27,,1
+CUST_00976,01/25/23,Enterprise,Healthcare,Australia,Business,399,12,1,51,-28,,2
+CUST_00977,06/29/23,Small Business,Finance,USA,Basic,49,36,5,77,60,,0
+CUST_00978,05/15/24,Enterprise,Finance,Australia,Basic,49,36,6,70,21,,1
+CUST_00979,06/10/23,Small Business,Technology,UK,Basic,49,24,10,70,-3,,1
+CUST_00980,06/26/23,Small Business,Real Estate,Australia,Basic,49,24,9,79,39,08/04/25,0
+CUST_00981,10/12/23,Mid-Market,Technology,USA,Basic,49,12,2,87,26,,0
+CUST_00982,03/04/23,Enterprise,Manufacturing,Other,Business,399,12,10,77,77,11/11/25,2
+CUST_00983,10/23/24,Enterprise,Real Estate,UK,Professional,149,24,11,99,-7,,1
+CUST_00984,10/27/24,Small Business,Retail,Australia,Professional,149,24,7,26,46,12/05/25,3
+CUST_00985,06/05/23,Small Business,Technology,UK,Basic,49,24,1,28,45,06/17/25,3
+CUST_00986,04/13/24,Startup,Finance,Other,Basic,49,24,10,60,38,,0
+CUST_00987,02/18/23,Startup,Real Estate,Australia,Basic,49,24,7,79,70,,0
+CUST_00988,03/25/23,Small Business,Technology,Australia,Professional,149,36,10,72,61,,0
+CUST_00989,12/27/23,Startup,Healthcare,UK,Basic,49,12,4,84,61,,0
+CUST_00990,11/19/24,Startup,Retail,UK,Basic,49,36,1,89,-1,,1
+CUST_00991,05/28/23,Small Business,Manufacturing,USA,Professional,149,36,6,39,-13,,1
+CUST_00992,09/21/24,Small Business,Healthcare,Other,Basic,49,1,1,34,13,,1
+CUST_00993,12/08/23,Enterprise,Healthcare,USA,Basic,49,36,5,84,68,,0
+CUST_00994,04/20/24,Small Business,Retail,Australia,Basic,49,24,9,80,90,,0
+CUST_00995,03/04/23,Small Business,Manufacturing,UK,Business,399,24,2,35,84,,2
+CUST_00996,12/26/23,Mid-Market,Finance,Australia,Professional,149,1,8,65,29,12/05/25,0
+CUST_00997,07/14/24,Enterprise,Real Estate,Australia,Basic,49,1,2,31,25,,3
+CUST_00998,11/23/23,Enterprise,Manufacturing,Canada,Basic,49,1,10,98,0,,1
+CUST_00999,05/21/23,Enterprise,Technology,Canada,Business,399,1,11,28,70,,2
